@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:41:14.604416",
+  "updated_at": "2026-12-08T21:16:25.774543",
   "origin": {
     "name": "Divinópolis",
     "uf": "MG",
@@ -7,8 +7,8 @@
     "lng": -44.8912
   },
   "stats": {
-    "total": 189,
-    "total_open": 114,
+    "total": 191,
+    "total_open": 117,
     "total_mg": 16,
     "closest": {
       "title": "Prefeitura de Cláudio",
@@ -29,18 +29,17 @@
       "MG": 16,
       "ES": 5,
       "PR": 7,
-      "RS": 13,
-      "SC": 25,
-      "GO": 4,
-      "Nacional": 66,
+      "RS": 14,
+      "SC": 26,
+      "GO": 3,
+      "Nacional": 65,
       "MT": 4,
       "AP": 1,
-      "RO": 1,
       "CE": 4,
-      "MA": 1,
+      "MA": 2,
       "PB": 5,
-      "PE": 1,
-      "PI": 1,
+      "PE": 2,
+      "PI": 2,
       "DF": 5,
       "BA": 2
     }
@@ -59,7 +58,7 @@
       "salary_val": 18847.36,
       "deadline_str": "15/02/2027",
       "deadline_iso": "2027-02-15",
-      "days_remaining": 71,
+      "days_remaining": 70,
       "vacancies": "94 vagas",
       "details": "94 vagas até R$ 18.847,36 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -87,7 +86,7 @@
       "salary_val": 8856.7,
       "deadline_str": "18/01/2027",
       "deadline_iso": "2027-01-18",
-      "days_remaining": 43,
+      "days_remaining": 42,
       "vacancies": "107 vagas",
       "details": "107 vagas até R$ 8.856,70 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -115,7 +114,7 @@
       "salary_val": 12865.41,
       "deadline_str": "08/01/2027",
       "deadline_iso": "2027-01-08",
-      "days_remaining": 33,
+      "days_remaining": 32,
       "vacancies": "55 vagas",
       "details": "55 vagas até R$ 12.865,41 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -143,7 +142,7 @@
       "salary_val": 5167.48,
       "deadline_str": "08/01/2027",
       "deadline_iso": "2027-01-08",
-      "days_remaining": 33,
+      "days_remaining": 32,
       "vacancies": "52 vagas",
       "details": "52 vagas até R$ 5.167,48 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -171,7 +170,7 @@
       "salary_val": 11778.84,
       "deadline_str": "07/01/2027",
       "deadline_iso": "2027-01-07",
-      "days_remaining": 32,
+      "days_remaining": 31,
       "vacancies": "10 vagas",
       "details": "10 vagas até R$ 11.778,84 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -199,7 +198,7 @@
       "salary_val": 9906.0,
       "deadline_str": "04/01/2027",
       "deadline_iso": "2027-01-04",
-      "days_remaining": 29,
+      "days_remaining": 28,
       "vacancies": "30 vagas",
       "details": "30 vagas até R$ 9.906,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -227,7 +226,7 @@
       "salary_val": 4510.8,
       "deadline_str": "03/01/2027",
       "deadline_iso": "2027-01-03",
-      "days_remaining": 28,
+      "days_remaining": 27,
       "vacancies": "23 vagas",
       "details": "23 vagas até R$ 4.510,80 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -255,7 +254,7 @@
       "salary_val": 7261.87,
       "deadline_str": "30/12/2026",
       "deadline_iso": "2026-12-30",
-      "days_remaining": 24,
+      "days_remaining": 23,
       "vacancies": "CR",
       "details": "Vagas até R$ 7.261,87 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -283,7 +282,7 @@
       "salary_val": 6370.21,
       "deadline_str": "28/12/2026",
       "deadline_iso": "2026-12-28",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "vacancies": "14 vagas",
       "details": "14 vagas até R$ 6.370,21 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -311,7 +310,7 @@
       "salary_val": 6593.75,
       "deadline_str": "28/12/2026",
       "deadline_iso": "2026-12-28",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "vacancies": "5 vagas",
       "details": "5 vagas até R$ 6.593,75 | Vários Cargos | Fundamental / Superior",
       "cargo_parts": [
@@ -339,7 +338,7 @@
       "salary_val": 5798.33,
       "deadline_str": "27/12/2026",
       "deadline_iso": "2026-12-27",
-      "days_remaining": 21,
+      "days_remaining": 20,
       "vacancies": "CR",
       "details": "Vagas até R$ 5.798,33 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -367,7 +366,7 @@
       "salary_val": 11066.44,
       "deadline_str": "23/12/2026",
       "deadline_iso": "2026-12-23",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "vacancies": "61 vagas",
       "details": "61 vagas até R$ 11.066,44 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -395,7 +394,7 @@
       "salary_val": 4872.29,
       "deadline_str": "21/12/2026",
       "deadline_iso": "2026-12-21",
-      "days_remaining": 15,
+      "days_remaining": 14,
       "vacancies": "4 vagas",
       "details": "4 vagas até R$ 4.872,29 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -423,7 +422,7 @@
       "salary_val": 14750.0,
       "deadline_str": "21/12/2026",
       "deadline_iso": "2026-12-21",
-      "days_remaining": 15,
+      "days_remaining": 14,
       "vacancies": "36 vagas",
       "details": "36 vagas até R$ 14.750,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -451,7 +450,7 @@
       "salary_val": 6520.36,
       "deadline_str": "20/12/2026",
       "deadline_iso": "2026-12-20",
-      "days_remaining": 14,
+      "days_remaining": 13,
       "vacancies": "5 vagas",
       "details": "5 vagas até R$ 6.520,36 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -479,7 +478,7 @@
       "salary_val": 6077.09,
       "deadline_str": "17/12/2026",
       "deadline_iso": "2026-12-17",
-      "days_remaining": 11,
+      "days_remaining": 10,
       "vacancies": "2 vagas",
       "details": "2 vagas até R$ 6.077,09 | Psicólogo, Médico | Superior",
       "cargo_parts": [
@@ -507,7 +506,7 @@
       "salary_val": 7544.48,
       "deadline_str": "16/12/2026",
       "deadline_iso": "2026-12-16",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "vacancies": "1 vagas",
       "details": "1 vaga até R$ 7.544,48 | Médico | Superior",
       "cargo_parts": [
@@ -535,7 +534,7 @@
       "salary_val": 14980.0,
       "deadline_str": "16/12/2026",
       "deadline_iso": "2026-12-16",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "vacancies": "CR",
       "details": "Vagas até R$ 14.980,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -563,7 +562,7 @@
       "salary_val": 10788.32,
       "deadline_str": "15/12/2026",
       "deadline_iso": "2026-12-15",
-      "days_remaining": 9,
+      "days_remaining": 8,
       "vacancies": "2 vagas",
       "details": "2 vagas até R$ 10.788,32 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -591,7 +590,7 @@
       "salary_val": 7991.27,
       "deadline_str": "14/12/2026",
       "deadline_iso": "2026-12-14",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "vacancies": "24 vagas",
       "details": "24 vagas até R$ 7.991,27 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -619,7 +618,7 @@
       "salary_val": 0.0,
       "deadline_str": "13/12/2026",
       "deadline_iso": "2026-12-13",
-      "days_remaining": 7,
+      "days_remaining": 6,
       "vacancies": "58 vagas",
       "details": "58 vagas | Médico Residente | Superior",
       "cargo_parts": [
@@ -647,7 +646,7 @@
       "salary_val": 15844.24,
       "deadline_str": "10/12/2026",
       "deadline_iso": "2026-12-10",
-      "days_remaining": 4,
+      "days_remaining": 3,
       "vacancies": "1 vagas",
       "details": "1 vaga até R$ 15.844,24 | Médico | Superior",
       "cargo_parts": [
@@ -675,7 +674,7 @@
       "salary_val": 15538.96,
       "deadline_str": "10/12/2026",
       "deadline_iso": "2026-12-10",
-      "days_remaining": 4,
+      "days_remaining": 3,
       "vacancies": "CR",
       "details": "Vagas até R$ 15.538,96 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -697,13 +696,13 @@
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-patrocinio-paulista-sp-divulga-editais-de-concurso-publico-e-processo-seletivo",
       "city": "Patrocínio Paulista",
       "uf": "SP",
-      "status": "Inscrições Abertas",
+      "status": "Últimos Dias",
       "is_open": true,
       "salary_str": "R$ 21.296,07",
       "salary_val": 21296.07,
       "deadline_str": "09/12/2026",
       "deadline_iso": "2026-12-09",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "vacancies": "2 vagas",
       "details": "2 vagas até R$ 21.296,07 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -731,7 +730,7 @@
       "salary_val": 12154.19,
       "deadline_str": "08/12/2026",
       "deadline_iso": "2026-12-08",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "vacancies": "5 vagas",
       "details": "5 vagas até R$ 12.154,19 | Enfermeiro, Analista de Sistemas Júnior, Médico | Superior",
       "cargo_parts": [
@@ -759,7 +758,7 @@
       "salary_val": 12132.37,
       "deadline_str": "29/12/2026",
       "deadline_iso": "2026-12-29",
-      "days_remaining": 23,
+      "days_remaining": 22,
       "vacancies": "137 vagas",
       "details": "137 vagas até R$ 12.132,37 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -787,7 +786,7 @@
       "salary_val": 16524.85,
       "deadline_str": "08/03/2027",
       "deadline_iso": "2027-03-08",
-      "days_remaining": 92,
+      "days_remaining": 91,
       "vacancies": "101 vagas",
       "details": "101 vagas até R$ 16.524,85 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -815,7 +814,7 @@
       "salary_val": 20743.06,
       "deadline_str": "02/03/2027",
       "deadline_iso": "2027-03-02",
-      "days_remaining": 86,
+      "days_remaining": 85,
       "vacancies": "99 vagas",
       "details": "99 vagas até R$ 20.743,06 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -843,7 +842,7 @@
       "salary_val": 13945.21,
       "deadline_str": "11/02/2027",
       "deadline_iso": "2027-02-11",
-      "days_remaining": 67,
+      "days_remaining": 66,
       "vacancies": "91 vagas",
       "details": "91 vagas até R$ 13.945,21 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -871,7 +870,7 @@
       "salary_val": 3242.0,
       "deadline_str": "10/02/2027",
       "deadline_iso": "2027-02-10",
-      "days_remaining": 66,
+      "days_remaining": 65,
       "vacancies": "64 vagas",
       "details": "64 vagas até R$ 3.242,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -899,7 +898,7 @@
       "salary_val": 20418.44,
       "deadline_str": "21/01/2027",
       "deadline_iso": "2027-01-21",
-      "days_remaining": 46,
+      "days_remaining": 45,
       "vacancies": "43 vagas",
       "details": "43 vagas até R$ 20.418,44 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -927,7 +926,7 @@
       "salary_val": 10207.61,
       "deadline_str": "20/01/2027",
       "deadline_iso": "2027-01-20",
-      "days_remaining": 45,
+      "days_remaining": 44,
       "vacancies": "73 vagas",
       "details": "73 vagas até R$ 10.207,61 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -955,7 +954,7 @@
       "salary_val": 8860.79,
       "deadline_str": "18/01/2027",
       "deadline_iso": "2027-01-18",
-      "days_remaining": 43,
+      "days_remaining": 42,
       "vacancies": "79 vagas",
       "details": "79 vagas até R$ 8.860,79 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -983,7 +982,7 @@
       "salary_val": 13500.0,
       "deadline_str": "15/01/2027",
       "deadline_iso": "2027-01-15",
-      "days_remaining": 40,
+      "days_remaining": 39,
       "vacancies": "155 vagas",
       "details": "155 vagas até R$ 13.500,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1011,7 +1010,7 @@
       "salary_val": 10000.0,
       "deadline_str": "06/01/2027",
       "deadline_iso": "2027-01-06",
-      "days_remaining": 31,
+      "days_remaining": 30,
       "vacancies": "88 vagas",
       "details": "88 vagas até R$ 10.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1039,7 +1038,7 @@
       "salary_val": 3576.46,
       "deadline_str": "30/12/2026",
       "deadline_iso": "2026-12-30",
-      "days_remaining": 24,
+      "days_remaining": 23,
       "vacancies": "32 vagas",
       "details": "32 vagas até R$ 3.576,46 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1067,7 +1066,7 @@
       "salary_val": 17612.87,
       "deadline_str": "28/12/2026",
       "deadline_iso": "2026-12-28",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "vacancies": "29 vagas",
       "details": "29 vagas até R$ 17.612,87 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1095,7 +1094,7 @@
       "salary_val": 4786.59,
       "deadline_str": "17/12/2026",
       "deadline_iso": "2026-12-17",
-      "days_remaining": 11,
+      "days_remaining": 10,
       "vacancies": "11 vagas",
       "details": "11 vagas até R$ 4.786,59 | Analista Superior, Médico Veterinário | Superior",
       "cargo_parts": [
@@ -1123,7 +1122,7 @@
       "salary_val": 17954.23,
       "deadline_str": "15/12/2026",
       "deadline_iso": "2026-12-15",
-      "days_remaining": 9,
+      "days_remaining": 8,
       "vacancies": "172 vagas",
       "details": "172 vagas até R$ 17.954,23 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1151,7 +1150,7 @@
       "salary_val": 6091.63,
       "deadline_str": "12/12/2026",
       "deadline_iso": "2026-12-12",
-      "days_remaining": 6,
+      "days_remaining": 5,
       "vacancies": "2 vagas",
       "details": "2 vagas até R$ 6.091,63 | Médico Veterinário | Superior",
       "cargo_parts": [
@@ -1179,7 +1178,7 @@
       "salary_val": 4978.6,
       "deadline_str": "11/12/2026",
       "deadline_iso": "2026-12-11",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "vacancies": "19 vagas",
       "details": "19 vagas até R$ 4.978,60 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1207,7 +1206,7 @@
       "salary_val": 18067.43,
       "deadline_str": "08/12/2026",
       "deadline_iso": "2026-12-08",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "vacancies": "CR",
       "details": "Cadastro reserva até R$ 18.067,43 | Farmacêutico, Médico, Fisioterapeuta | Superior",
       "cargo_parts": [
@@ -1235,7 +1234,7 @@
       "salary_val": 7280.0,
       "deadline_str": "14/01/2027",
       "deadline_iso": "2027-01-14",
-      "days_remaining": 39,
+      "days_remaining": 38,
       "vacancies": "356 vagas",
       "details": "356 vagas até R$ 7.280,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1263,7 +1262,7 @@
       "salary_val": 7595.19,
       "deadline_str": "16/12/2026",
       "deadline_iso": "2026-12-16",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "vacancies": "30 vagas",
       "details": "30 vagas até R$ 7.595,19 | Médico | Superior",
       "cargo_parts": [
@@ -1291,7 +1290,7 @@
       "salary_val": 7362.5,
       "deadline_str": "14/12/2026",
       "deadline_iso": "2026-12-14",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "vacancies": "33 vagas",
       "details": "33 vagas até R$ 7.362,50 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1319,7 +1318,7 @@
       "salary_val": 14000.0,
       "deadline_str": "14/12/2026",
       "deadline_iso": "2026-12-14",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "vacancies": "25 vagas",
       "details": "25 vagas até R$ 14.000,00 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1347,7 +1346,7 @@
       "salary_val": 4554.0,
       "deadline_str": "08/12/2026",
       "deadline_iso": "2026-12-08",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "vacancies": "157 vagas",
       "details": "157 vagas até R$ 4.554,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1375,7 +1374,7 @@
       "salary_val": 10314.75,
       "deadline_str": "10/01/2027",
       "deadline_iso": "2027-01-10",
-      "days_remaining": 35,
+      "days_remaining": 34,
       "vacancies": "2 vagas",
       "details": "2 vagas até R$ 10.314,75 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1403,7 +1402,7 @@
       "salary_val": 21415.26,
       "deadline_str": "07/01/2027",
       "deadline_iso": "2027-01-07",
-      "days_remaining": 32,
+      "days_remaining": 31,
       "vacancies": "47 vagas",
       "details": "47 vagas até R$ 21.415,26 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1431,7 +1430,7 @@
       "salary_val": 20845.24,
       "deadline_str": "28/12/2026",
       "deadline_iso": "2026-12-28",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "vacancies": "3 vagas",
       "details": "3 vagas até R$ 20.845,24 | Médico | Superior",
       "cargo_parts": [
@@ -1459,7 +1458,7 @@
       "salary_val": 22836.51,
       "deadline_str": "27/12/2026",
       "deadline_iso": "2026-12-27",
-      "days_remaining": 21,
+      "days_remaining": 20,
       "vacancies": "126 vagas",
       "details": "126 vagas até R$ 22.836,51 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1476,6 +1475,34 @@
     },
     {
       "id": 52,
+      "title": "Prefeitura de Campo Mourão",
+      "headline": "Prefeitura de Campo Mourão - PR abre seleção com salários de até R$ 10.374,76",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-mourao-pr-abre-selecao-com-salarios-de-ate-10374",
+      "city": "Campo Mourão",
+      "uf": "PR",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 10.374,76",
+      "salary_val": 10374.76,
+      "deadline_str": "21/12/2026",
+      "deadline_iso": "2026-12-21",
+      "days_remaining": 14,
+      "vacancies": "6 vagas",
+      "details": "6 vagas até R$ 10.374,76 | Vários Cargos | Médio / Superior",
+      "cargo_parts": [
+        "6 vagas até R$ 10.374,76",
+        "Vários Cargos",
+        "Médio / Superior"
+      ],
+      "dist_km": 884.7,
+      "dist_road_km": 1105.9,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -24.0463,
+      "lng": -52.378,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Campo+Mour%C3%A3o%2C+PR%2C+Brasil"
+    },
+    {
+      "id": 53,
       "title": "Prefeitura de Doutor Ulysses",
       "headline": "Prefeitura de Doutor Ulysses - PR abre processo seletivo com 69 vagas e salários de até R$ 11.829,35",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-doutor-ulysses-pr-abre-processo-seletivo-com-69-vagas-e-salarios-de-ate-11829",
@@ -1487,7 +1514,7 @@
       "salary_val": 11829.35,
       "deadline_str": "11/12/2026",
       "deadline_iso": "2026-12-11",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "vacancies": "69 vagas",
       "details": "69 vagas até R$ 11.829,35 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1503,19 +1530,19 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Doutor+Ulysses%2C+PR%2C+Brasil"
     },
     {
-      "id": 53,
+      "id": 54,
       "title": "Prefeitura de Reserva",
       "headline": "Prefeitura de Reserva - PR abre processo seletivo com 37 vagas e salários de até R$ 19.469,16",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-reserva-pr-abre-processo-seletivo-com-37-vagas-e-salarios-de-ate-19469",
       "city": "Reserva",
       "uf": "PR",
-      "status": "Inscrições Abertas",
+      "status": "Últimos Dias",
       "is_open": true,
       "salary_str": "R$ 19.469,16",
       "salary_val": 19469.16,
       "deadline_str": "09/12/2026",
       "deadline_iso": "2026-12-09",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "vacancies": "37 vagas",
       "details": "37 vagas até R$ 19.469,16 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -1531,34 +1558,6 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Reserva%2C+PR%2C+Brasil"
     },
     {
-      "id": 54,
-      "title": "FASMO - Fundação de Atenção à Saúde de Morretes",
-      "headline": "FASMO de Morretes - PR abre processo seletivo para cadastro reserva em cargos de saúde",
-      "link": "https://www.pciconcursos.com.br/noticias/fasmo-de-morretes-pr-abre-processo-seletivo-para-cadastro-reserva-em-cargos-de-saude",
-      "city": "Morretes",
-      "uf": "PR",
-      "status": "Últimos Dias",
-      "is_open": true,
-      "salary_str": "R$ 4.750,00",
-      "salary_val": 4750.0,
-      "deadline_str": "07/12/2026",
-      "deadline_iso": "2026-12-07",
-      "days_remaining": 1,
-      "vacancies": "CR",
-      "details": "Vagas até R$ 4.750,00 | Enfermeiro, Técnico de Enfermagem, Médico | Médio / Superior",
-      "cargo_parts": [
-        "Vagas até R$ 4.750,00",
-        "Enfermeiro, Técnico de Enfermagem, Médico",
-        "Médio / Superior"
-      ],
-      "dist_km": 717.2,
-      "dist_road_km": 896.5,
-      "distance_category": "Muito Distante (> 600 km)",
-      "lat": -25.4744,
-      "lng": -48.8345,
-      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Morretes%2C+PR%2C+Brasil"
-    },
-    {
       "id": 55,
       "title": "Prefeitura de Flores da Cunha",
       "headline": "Prefeitura de Flores da Cunha - RS abre seleção para médico ginecologista com salário de R$ 10.063,14",
@@ -1571,7 +1570,7 @@
       "salary_val": 10063.14,
       "deadline_str": "08/01/2027",
       "deadline_iso": "2027-01-08",
-      "days_remaining": 33,
+      "days_remaining": 32,
       "vacancies": "CR",
       "details": "Vagas até R$ 10.063,14 | Médico | Superior",
       "cargo_parts": [
@@ -1599,7 +1598,7 @@
       "salary_val": 9778.79,
       "deadline_str": "02/01/2027",
       "deadline_iso": "2027-01-02",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "vacancies": "10 vagas",
       "details": "10 vagas até R$ 9.778,79 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -1627,7 +1626,7 @@
       "salary_val": 6146.7,
       "deadline_str": "30/12/2026",
       "deadline_iso": "2026-12-30",
-      "days_remaining": 24,
+      "days_remaining": 23,
       "vacancies": "88 vagas",
       "details": "88 vagas até R$ 6.146,70 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1655,7 +1654,7 @@
       "salary_val": 19574.72,
       "deadline_str": "29/12/2026",
       "deadline_iso": "2026-12-29",
-      "days_remaining": 23,
+      "days_remaining": 22,
       "vacancies": "23 vagas",
       "details": "23 vagas até R$ 19.574,72 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1683,7 +1682,7 @@
       "salary_val": 7462.95,
       "deadline_str": "29/12/2026",
       "deadline_iso": "2026-12-29",
-      "days_remaining": 23,
+      "days_remaining": 22,
       "vacancies": "115 vagas",
       "details": "115 vagas até R$ 7.462,95 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1711,7 +1710,7 @@
       "salary_val": 12066.62,
       "deadline_str": "22/12/2026",
       "deadline_iso": "2026-12-22",
-      "days_remaining": 16,
+      "days_remaining": 15,
       "vacancies": "45 vagas",
       "details": "45 vagas até R$ 12.066,62 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -1739,7 +1738,7 @@
       "salary_val": 5215.39,
       "deadline_str": "21/12/2026",
       "deadline_iso": "2026-12-21",
-      "days_remaining": 15,
+      "days_remaining": 14,
       "vacancies": "30 vagas",
       "details": "30 vagas até R$ 5.215,39 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1767,7 +1766,7 @@
       "salary_val": 5608.7,
       "deadline_str": "14/12/2026",
       "deadline_iso": "2026-12-14",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "vacancies": "44 vagas",
       "details": "44 vagas até R$ 5.608,70 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1795,7 +1794,7 @@
       "salary_val": 5251.48,
       "deadline_str": "11/12/2026",
       "deadline_iso": "2026-12-11",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "vacancies": "CR",
       "details": "Vagas até R$ 5.251,48 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -1812,6 +1811,34 @@
     },
     {
       "id": 64,
+      "title": "Prefeitura de Encruzilhada do Sul",
+      "headline": "Prefeitura de Encruzilhada do Sul - RS abre processo seletivo para diversos cargos em cadastro reserva",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-diversos-cargos-em-cadastro-reserva",
+      "city": "Encruzilhada do Sul",
+      "uf": "RS",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 3.552,97",
+      "salary_val": 3552.97,
+      "deadline_str": "11/12/2026",
+      "deadline_iso": "2026-12-11",
+      "days_remaining": 4,
+      "vacancies": "CR",
+      "details": "Vagas até R$ 3.552,97 | Vários Cargos | Fundamental / Superior",
+      "cargo_parts": [
+        "Vagas até R$ 3.552,97",
+        "Vários Cargos",
+        "Fundamental / Superior"
+      ],
+      "dist_km": 1386.3,
+      "dist_road_km": 1732.9,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -30.543,
+      "lng": -52.5204,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Encruzilhada+do+Sul%2C+RS%2C+Brasil"
+    },
+    {
+      "id": 65,
       "title": "Prefeitura do Chuí",
       "headline": "Prefeitura do Chuí - RS abre seleção para diversos cargos e formação de cadastro reserva",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-do-chui-rs-abre-selecao-para-diversos-cargos-e-formacao-de-cadastro-reserva",
@@ -1823,7 +1850,7 @@
       "salary_val": 5138.36,
       "deadline_str": "10/12/2026",
       "deadline_iso": "2026-12-10",
-      "days_remaining": 4,
+      "days_remaining": 3,
       "vacancies": "CR",
       "details": "Vagas até R$ 5.138,36 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1839,19 +1866,19 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Chu%C3%AD%2C+RS%2C+Brasil"
     },
     {
-      "id": 65,
+      "id": 66,
       "title": "Prefeitura de Porto Mauá",
       "headline": "Prefeitura de Porto Mauá - RS abre seleção para médico veterinário com salário de R$ 2.187,66",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-maua-rs-abre-selecao-para-medico-veterinario-com-salario-de-2187",
       "city": "Porto Mauá",
       "uf": "RS",
-      "status": "Inscrições Abertas",
+      "status": "Últimos Dias",
       "is_open": true,
       "salary_str": "R$ 2.187,66",
       "salary_val": 2187.66,
       "deadline_str": "09/12/2026",
       "deadline_iso": "2026-12-09",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "vacancies": "1 vagas",
       "details": "1 vaga até R$ 2.187,66 | Médico Veterinário | Superior",
       "cargo_parts": [
@@ -1867,19 +1894,19 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Porto+Mau%C3%A1%2C+RS%2C+Brasil"
     },
     {
-      "id": 66,
+      "id": 67,
       "title": "Prefeitura de Antônio Prado",
       "headline": "Prefeitura de Antônio Prado - RS abre concurso público com salários de até R$ 10.352,30",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-prado-rs-abre-concurso-publico-com-salarios-de-ate-10352",
       "city": "Antônio Prado",
       "uf": "RS",
-      "status": "Inscrições Abertas",
+      "status": "Últimos Dias",
       "is_open": true,
       "salary_str": "R$ 10.352,30",
       "salary_val": 10352.3,
       "deadline_str": "09/12/2026",
       "deadline_iso": "2026-12-09",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "vacancies": "21 vagas",
       "details": "21 vagas até R$ 10.352,30 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -1895,7 +1922,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Ant%C3%B4nio+Prado%2C+RS%2C+Brasil"
     },
     {
-      "id": 67,
+      "id": 68,
       "title": "Prefeitura de Itapema",
       "headline": "Prefeitura de Itapema - SC abre concurso com 75 vagas e salários de até R$ 12.308,00",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-75-vagas-e-salarios-de-ate-12308",
@@ -1907,7 +1934,7 @@
       "salary_val": 12308.0,
       "deadline_str": "21/01/2027",
       "deadline_iso": "2027-01-21",
-      "days_remaining": 46,
+      "days_remaining": 45,
       "vacancies": "75 vagas",
       "details": "75 vagas até R$ 12.308,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1923,7 +1950,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Itapema%2C+SC%2C+Brasil"
     },
     {
-      "id": 68,
+      "id": 69,
       "title": "Prefeitura de Lages",
       "headline": "Município de Lages - SC abre processo seletivo com salários de até R$ 21.487,18",
       "link": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
@@ -1935,7 +1962,7 @@
       "salary_val": 21487.18,
       "deadline_str": "14/01/2027",
       "deadline_iso": "2027-01-14",
-      "days_remaining": 39,
+      "days_remaining": 38,
       "vacancies": "44 vagas",
       "details": "44 vagas até R$ 21.487,18 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -1951,7 +1978,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Lages%2C+SC%2C+Brasil"
     },
     {
-      "id": 69,
+      "id": 70,
       "title": "Prefeitura de Chapecó",
       "headline": "Município de Chapecó - SC abre concurso com 91 vagas e salários de até R$ 25.599,11",
       "link": "https://www.pciconcursos.com.br/noticias/municipio-de-chapeco-sc-abre-concurso-com-91-vagas-e-salarios-de-ate-25599",
@@ -1963,7 +1990,7 @@
       "salary_val": 25599.11,
       "deadline_str": "07/01/2027",
       "deadline_iso": "2027-01-07",
-      "days_remaining": 32,
+      "days_remaining": 31,
       "vacancies": "91 vagas",
       "details": "91 vagas até R$ 25.599,11 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -1979,7 +2006,35 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Chapec%C3%B3%2C+SC%2C+Brasil"
     },
     {
-      "id": 70,
+      "id": 71,
+      "title": "Prefeitura de Santa Terezinha",
+      "headline": "Prefeitura de Santa Terezinha - SC abre concurso e processo seletivo com 57 vagas",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-terezinha-sc-abre-concurso-e-processo-seletivo-com-57-vagas",
+      "city": "Santa Terezinha",
+      "uf": "SC",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 24.036,60",
+      "salary_val": 24036.6,
+      "deadline_str": "06/01/2027",
+      "deadline_iso": "2027-01-06",
+      "days_remaining": 30,
+      "vacancies": "57 vagas",
+      "details": "57 vagas até R$ 24.036,60 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
+      "cargo_parts": [
+        "57 vagas até R$ 24.036,60",
+        "Vários Cargos",
+        "Fundamental / Médio / Técnico / Superior"
+      ],
+      "dist_km": 903.7,
+      "dist_road_km": 1129.6,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -26.7813,
+      "lng": -50.009,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Santa+Terezinha%2C+SC%2C+Brasil"
+    },
+    {
+      "id": 72,
       "title": "Prefeitura de Tijucas",
       "headline": "Prefeitura de Tijucas - SC abre concursos públicos com salários de até R$ 9.941,61",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941",
@@ -1991,7 +2046,7 @@
       "salary_val": 9941.61,
       "deadline_str": "05/01/2027",
       "deadline_iso": "2027-01-05",
-      "days_remaining": 30,
+      "days_remaining": 29,
       "vacancies": "97 vagas",
       "details": "97 vagas até R$ 9.941,61 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -2007,7 +2062,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Tijucas%2C+SC%2C+Brasil"
     },
     {
-      "id": 71,
+      "id": 73,
       "title": "Prefeitura de Ponte Serrada",
       "headline": "Prefeitura de Ponte Serrada - SC abre processo seletivo para cadastro reserva com salários de até R$ 20.142,18",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-serrada-sc-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-20142",
@@ -2019,7 +2074,7 @@
       "salary_val": 20142.18,
       "deadline_str": "31/12/2026",
       "deadline_iso": "2026-12-31",
-      "days_remaining": 25,
+      "days_remaining": 24,
       "vacancies": "CR",
       "details": "Vagas até R$ 20.142,18 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2035,7 +2090,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Ponte+Serrada%2C+SC%2C+Brasil"
     },
     {
-      "id": 72,
+      "id": 74,
       "title": "Prefeitura de Vargem",
       "headline": "Prefeitura de Vargem - SC abre concurso com 70 vagas e salários de até R$ 24 mil",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-sc-abre-concurso-com-70-vagas-e-salarios-de-ate-24-mil",
@@ -2047,7 +2102,7 @@
       "salary_val": 24027.75,
       "deadline_str": "28/12/2026",
       "deadline_iso": "2026-12-28",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "vacancies": "70 vagas",
       "details": "70 vagas até R$ 24.027,75 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2063,7 +2118,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Vargem%2C+SC%2C+Brasil"
     },
     {
-      "id": 73,
+      "id": 75,
       "title": "SEMSA - Secretaria Municipal de Saúde",
       "headline": "Prefeitura de Schroeder - SC abre vagas para níveis técnico e superior na saúde",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-vagas-para-niveis-tecnico-e-superior-na-saude",
@@ -2075,7 +2130,7 @@
       "salary_val": 22843.97,
       "deadline_str": "27/12/2026",
       "deadline_iso": "2026-12-27",
-      "days_remaining": 21,
+      "days_remaining": 20,
       "vacancies": "3 vagas",
       "details": "3 vagas até R$ 22.843,97 | Técnico de Enfermagem, Enfermeiro, Médico | Técnico / Superior",
       "cargo_parts": [
@@ -2091,7 +2146,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Schroeder%2C+SC%2C+Brasil"
     },
     {
-      "id": 74,
+      "id": 76,
       "title": "Pedras Grandes (FUMPEG e SAMAE)",
       "headline": "Município de Pedras Grandes - SC abre processos seletivos com 11 vagas e cadastro reserva",
       "link": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
@@ -2103,7 +2158,7 @@
       "salary_val": 15741.82,
       "deadline_str": "26/12/2026",
       "deadline_iso": "2026-12-26",
-      "days_remaining": 20,
+      "days_remaining": 19,
       "vacancies": "11 vagas",
       "details": "11 vagas até R$ 15.741,82 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2119,7 +2174,35 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Pedras+Grandes%2C+SC%2C+Brasil"
     },
     {
-      "id": 75,
+      "id": 77,
+      "title": "Prefeitura de Planalto Alegre",
+      "headline": "Prefeitura de Planalto Alegre - SC abre 25 vagas com salários de até R$ 11.600,29",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-planalto-alegre-sc-abre-25-vagas-com-salarios-de-ate-11600",
+      "city": "Planalto Alegre",
+      "uf": "SC",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 11.600,29",
+      "salary_val": 11600.29,
+      "deadline_str": "23/12/2026",
+      "deadline_iso": "2026-12-23",
+      "days_remaining": 16,
+      "vacancies": "25 vagas",
+      "details": "25 vagas até R$ 11.600,29 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
+      "cargo_parts": [
+        "25 vagas até R$ 11.600,29",
+        "Vários Cargos",
+        "Fundamental / Médio / Técnico / Superior"
+      ],
+      "dist_km": 1118.9,
+      "dist_road_km": 1398.6,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -27.0704,
+      "lng": -52.867,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Planalto+Alegre%2C+SC%2C+Brasil"
+    },
+    {
+      "id": 78,
       "title": "Prefeitura de Santo Amaro da Imperatriz",
       "headline": "Prefeitura de Santo Amaro da Imperatriz - SC abre processos seletivos com salários de até R$ 10.800,00",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-amaro-da-imperatriz-sc-abre-processos-seletivos-com-salarios-de-ate-10800",
@@ -2131,7 +2214,7 @@
       "salary_val": 10885.6,
       "deadline_str": "23/12/2026",
       "deadline_iso": "2026-12-23",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "vacancies": "CR",
       "details": "Vagas até R$ 10.885,60 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2147,7 +2230,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Santo+Amaro+da+Imperatriz%2C+SC%2C+Brasil"
     },
     {
-      "id": 76,
+      "id": 79,
       "title": "Prefeitura de Matos Costa",
       "headline": "Prefeitura de Matos Costa - SC abre seleção com salários de até R$ 5.529,01",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-matos-costa-sc-abre-selecao-com-salarios-de-ate-5529",
@@ -2159,7 +2242,7 @@
       "salary_val": 5529.01,
       "deadline_str": "23/12/2026",
       "deadline_iso": "2026-12-23",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "vacancies": "44 vagas",
       "details": "44 vagas até R$ 5.529,01 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2175,7 +2258,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Matos+Costa%2C+SC%2C+Brasil"
     },
     {
-      "id": 77,
+      "id": 80,
       "title": "Prefeitura de Chapadão do Lageado",
       "headline": "Prefeitura de Chapadão do Lageado - SC abre processo seletivo com salários de até R$ 21.291,71",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-chapadao-do-lageado-sc-abre-processo-seletivo-com-salarios-de-ate-21291",
@@ -2187,7 +2270,7 @@
       "salary_val": 21291.71,
       "deadline_str": "23/12/2026",
       "deadline_iso": "2026-12-23",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "vacancies": "9 vagas",
       "details": "9 vagas até R$ 21.291,71 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2203,7 +2286,35 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Chapad%C3%A3o+do+Lageado%2C+SC%2C+Brasil"
     },
     {
-      "id": 78,
+      "id": 81,
+      "title": "Prefeitura de Alfredo Wagner",
+      "headline": "Prefeitura de Alfredo Wagner - SC abre processo seletivo para cadastro reserva em diversas áreas",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alfredo-wagner-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
+      "city": "Alfredo Wagner",
+      "uf": "SC",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 13.443,90",
+      "salary_val": 13443.9,
+      "deadline_str": "21/12/2026",
+      "deadline_iso": "2026-12-21",
+      "days_remaining": 14,
+      "vacancies": "CR",
+      "details": "Cadastro reserva até R$ 13.443,90 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
+      "cargo_parts": [
+        "Cadastro reserva até R$ 13.443,90",
+        "Vários Cargos",
+        "Fundamental / Médio / Técnico / Superior"
+      ],
+      "dist_km": 953.2,
+      "dist_road_km": 1191.5,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -27.7001,
+      "lng": -49.3273,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Alfredo+Wagner%2C+SC%2C+Brasil"
+    },
+    {
+      "id": 82,
       "title": "Prefeitura de Passos Maia",
       "headline": "Prefeitura de Passos Maia - SC abre processo seletivo com salários de até R$ 20.520,18",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passos-maia-sc-abre-processo-seletivo-com-salarios-de-ate-20520",
@@ -2215,7 +2326,7 @@
       "salary_val": 20520.18,
       "deadline_str": "21/12/2026",
       "deadline_iso": "2026-12-21",
-      "days_remaining": 15,
+      "days_remaining": 14,
       "vacancies": "Cadastro de Reserva",
       "details": "Cadastro de reserva até R$ 20.520,18 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2231,7 +2342,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Passos+Maia%2C+SC%2C+Brasil"
     },
     {
-      "id": 79,
+      "id": 83,
       "title": "Prefeitura de Faxinal dos Guedes",
       "headline": "Prefeitura de Faxinal dos Guedes - SC abre concurso e processo seletivo com 12 vagas imediatas",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-faxinal-dos-guedes-sc-abre-concurso-e-processo-seletivo-com-12-vagas-imediatas",
@@ -2243,7 +2354,7 @@
       "salary_val": 7454.79,
       "deadline_str": "21/12/2026",
       "deadline_iso": "2026-12-21",
-      "days_remaining": 15,
+      "days_remaining": 14,
       "vacancies": "12 vagas",
       "details": "12 vagas até R$ 7.454,79 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -2259,7 +2370,35 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Faxinal+dos+Guedes%2C+SC%2C+Brasil"
     },
     {
-      "id": 80,
+      "id": 84,
+      "title": "SES - Secretaria de Estado da Saúde",
+      "headline": "Secretaria de Estado da Saúde - SC abre vagas para médicos em Mafra",
+      "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-estado-da-saude-sc-abre-vagas-para-medicos-em-mafra",
+      "city": "Mafra",
+      "uf": "SC",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 10.581,16",
+      "salary_val": 10581.16,
+      "deadline_str": "18/12/2026",
+      "deadline_iso": "2026-12-18",
+      "days_remaining": 11,
+      "vacancies": "3 vagas",
+      "details": "3 vagas até R$ 10.581,16 | Médico especialista | Superior",
+      "cargo_parts": [
+        "3 vagas até R$ 10.581,16",
+        "Médico especialista",
+        "Superior"
+      ],
+      "dist_km": 832.7,
+      "dist_road_km": 1040.9,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -26.1159,
+      "lng": -49.8086,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Mafra%2C+SC%2C+Brasil"
+    },
+    {
+      "id": 85,
       "title": "Prefeitura de São Bento do Sul e Fundação Cultural de São Bento do Sul",
       "headline": "Prefeitura e Fundação Cultural de São Bento do Sul - SC abrem processo seletivo com salários de até R$ 20.795,15",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-fundacao-cultural-de-sao-bento-do-sul-sc-abrem-processo-seletivo-com-salarios-de-ate-20795",
@@ -2271,7 +2410,7 @@
       "salary_val": 20795.15,
       "deadline_str": "18/12/2026",
       "deadline_iso": "2026-12-18",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "vacancies": "6 vagas",
       "details": "6 vagas até R$ 20.795,15 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -2287,7 +2426,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/S%C3%A3o+Bento+do+Sul%2C+SC%2C+Brasil"
     },
     {
-      "id": 81,
+      "id": 86,
       "title": "Prefeitura de Pouso Redondo",
       "headline": "Prefeitura de Pouso Redondo - SC abre processo seletivo com salários de até R$ 21 mil",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pouso-redondo-sc-abre-processo-seletivo-com-salarios-de-ate-21-mil",
@@ -2299,7 +2438,7 @@
       "salary_val": 21091.49,
       "deadline_str": "18/12/2026",
       "deadline_iso": "2026-12-18",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "vacancies": "CR",
       "details": "Vagas até R$ 21.091,49 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -2315,7 +2454,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Pouso+Redondo%2C+SC%2C+Brasil"
     },
     {
-      "id": 82,
+      "id": 87,
       "title": "CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI",
       "headline": "CIM-AMFRI - SC abre processo seletivo para profissionais de nível superior",
       "link": "https://www.pciconcursos.com.br/noticias/cim-amfri-sc-abre-processo-seletivo-para-profissionais-de-nivel-superior",
@@ -2327,7 +2466,7 @@
       "salary_val": 11569.13,
       "deadline_str": "18/12/2026",
       "deadline_iso": "2026-12-18",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "vacancies": "CR",
       "details": "Vagas até R$ 11.569,13 | Analista Ambiental, Contador, Médico(a) Veterinário(a) | Superior",
       "cargo_parts": [
@@ -2343,7 +2482,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/%C3%93rg%C3%A3o+Estadual+%28SC%29%2C+SC%2C+Brasil"
     },
     {
-      "id": 83,
+      "id": 88,
       "title": "Prefeitura do Município de Curitibanos",
       "headline": "Prefeitura de Curitibanos - SC abre concurso público com salários de até R$ 13.096,78",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curitibanos-sc-abre-concurso-publico-com-salarios-de-ate-13096",
@@ -2355,7 +2494,7 @@
       "salary_val": 13096.78,
       "deadline_str": "16/12/2026",
       "deadline_iso": "2026-12-16",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "vacancies": "14 vagas",
       "details": "14 vagas até R$ 13.096,78 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -2371,7 +2510,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Curitibanos%2C+SC%2C+Brasil"
     },
     {
-      "id": 84,
+      "id": 89,
       "title": "SES - Secretaria de Estado da Saúde",
       "headline": "SES - SC abre seleção para médicos em diversas especialidades na Grande Florianópolis",
       "link": "https://www.pciconcursos.com.br/noticias/ses-sc-abre-selecao-para-medicos-em-diversas-especialidades-na-grande-florianopolis",
@@ -2383,7 +2522,7 @@
       "salary_val": 8513.06,
       "deadline_str": "15/12/2026",
       "deadline_iso": "2026-12-15",
-      "days_remaining": 9,
+      "days_remaining": 8,
       "vacancies": "9 vagas",
       "details": "9 vagas até R$ 8.513,06 | Médico | Superior",
       "cargo_parts": [
@@ -2399,7 +2538,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Florian%C3%B3polis%2C+SC%2C+Brasil"
     },
     {
-      "id": 85,
+      "id": 90,
       "title": "IMA - Instituto do Meio Ambiente do Estado de Santa Catarina",
       "headline": "IMA - SC abre concurso público com salários de até R$ 12.300,00",
       "link": "https://www.pciconcursos.com.br/noticias/ima-sc-abre-concurso-publico-com-salarios-de-ate-12300",
@@ -2411,7 +2550,7 @@
       "salary_val": 12300.0,
       "deadline_str": "14/12/2026",
       "deadline_iso": "2026-12-14",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "vacancies": "18 vagas",
       "details": "18 vagas até R$ 12.300,00 | Vários Cargos | Técnico / Superior",
       "cargo_parts": [
@@ -2427,7 +2566,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/%C3%93rg%C3%A3o+Estadual+%28SC%29%2C+SC%2C+Brasil"
     },
     {
-      "id": 86,
+      "id": 91,
       "title": "Prefeitura de Palmitos",
       "headline": "Prefeitura de Palmitos - SC abre processo seletivo com salários de até R$ 26.258,84",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
@@ -2439,7 +2578,7 @@
       "salary_val": 26258.84,
       "deadline_str": "12/12/2026",
       "deadline_iso": "2026-12-12",
-      "days_remaining": 6,
+      "days_remaining": 5,
       "vacancies": "CR",
       "details": "Vagas até R$ 26.258,84 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2455,19 +2594,19 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Palmitos%2C+SC%2C+Brasil"
     },
     {
-      "id": 87,
+      "id": 92,
       "title": "SES - Secretaria de Estado da Saúde",
       "headline": "Secretaria de Estado da Saúde - SC abre seleção para médicos e técnicos em Lages",
       "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-estado-da-saude-sc-abre-selecao-para-medicos-e-tecnicos-em-lages",
       "city": "Lages",
       "uf": "SC",
-      "status": "Inscrições Abertas",
+      "status": "Últimos Dias",
       "is_open": true,
       "salary_str": "R$ 10.581,16",
       "salary_val": 10581.16,
       "deadline_str": "09/12/2026",
       "deadline_iso": "2026-12-09",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "vacancies": "3 vagas",
       "details": "3 vagas até R$ 10.581,16 | Médico especialista, Técnico em Enfermagem | Técnico / Superior",
       "cargo_parts": [
@@ -2483,7 +2622,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Lages%2C+SC%2C+Brasil"
     },
     {
-      "id": 88,
+      "id": 93,
       "title": "Prefeitura de Itaiópolis",
       "headline": "Prefeitura de Itaiópolis - SC abre processo seletivo para cadastro reserva em diversas áreas",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaiopolis-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
@@ -2495,7 +2634,7 @@
       "salary_val": 16487.72,
       "deadline_str": "08/12/2026",
       "deadline_iso": "2026-12-08",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "vacancies": "CR",
       "details": "Vagas até R$ 16.487,72 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2511,91 +2650,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Itai%C3%B3polis%2C+SC%2C+Brasil"
     },
     {
-      "id": 89,
-      "title": "Prefeitura de Macieira",
-      "headline": "Prefeitura de Macieira - SC abre processo seletivo com 15 vagas e salários de até R$ 24.960,42",
-      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-macieira-sc-abre-processo-seletivo-com-15-vagas-e-salarios-de-ate-24960",
-      "city": "Macieira",
-      "uf": "SC",
-      "status": "Últimos Dias",
-      "is_open": true,
-      "salary_str": "R$ 24.960,42",
-      "salary_val": 24960.42,
-      "deadline_str": "07/12/2026",
-      "deadline_iso": "2026-12-07",
-      "days_remaining": 1,
-      "vacancies": "15 vagas",
-      "details": "15 vagas até R$ 24.960,42 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
-      "cargo_parts": [
-        "15 vagas até R$ 24.960,42",
-        "Vários Cargos",
-        "Fundamental / Médio / Técnico / Superior"
-      ],
-      "dist_km": 996.2,
-      "dist_road_km": 1245.2,
-      "distance_category": "Muito Distante (> 600 km)",
-      "lat": -26.8552,
-      "lng": -51.3705,
-      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Macieira%2C+SC%2C+Brasil"
-    },
-    {
-      "id": 90,
-      "title": "Prefeitura de Nova Itaberaba",
-      "headline": "Prefeitura de Nova Itaberaba - SC abre processo seletivo com 4 vagas e cadastro de reserva",
-      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-itaberaba-sc-abre-processo-seletivo-com-4-vagas-e-cadastro-de-reserva",
-      "city": "Nova Itaberaba",
-      "uf": "SC",
-      "status": "Últimos Dias",
-      "is_open": true,
-      "salary_str": "R$ 25.482,65",
-      "salary_val": 25482.65,
-      "deadline_str": "07/12/2026",
-      "deadline_iso": "2026-12-07",
-      "days_remaining": 1,
-      "vacancies": "4 vagas",
-      "details": "4 vagas até R$ 25.482,65 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
-      "cargo_parts": [
-        "4 vagas até R$ 25.482,65",
-        "Vários Cargos",
-        "Fundamental / Médio / Técnico / Superior"
-      ],
-      "dist_km": 1105.6,
-      "dist_road_km": 1382.0,
-      "distance_category": "Muito Distante (> 600 km)",
-      "lat": -26.9428,
-      "lng": -52.8141,
-      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Nova+Itaberaba%2C+SC%2C+Brasil"
-    },
-    {
-      "id": 91,
-      "title": "Prefeitura de São Miguel do Oeste",
-      "headline": "Prefeitura de São Miguel do Oeste - SC abre seleção para cadastro de reserva em diversas áreas",
-      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-do-oeste-sc-abre-selecao-para-cadastro-de-reserva-em-diversas-areas",
-      "city": "São Miguel do Oeste",
-      "uf": "SC",
-      "status": "Últimos Dias",
-      "is_open": true,
-      "salary_str": "R$ 26.375,18",
-      "salary_val": 26375.18,
-      "deadline_str": "07/12/2026",
-      "deadline_iso": "2026-12-07",
-      "days_remaining": 1,
-      "vacancies": "Cadastro de Reserva",
-      "details": "Cadastro de reserva até R$ 26.375,18 | Vários Cargos | Médio / Superior",
-      "cargo_parts": [
-        "Cadastro de reserva até R$ 26.375,18",
-        "Vários Cargos",
-        "Médio / Superior"
-      ],
-      "dist_km": 1143.7,
-      "dist_road_km": 1429.6,
-      "distance_category": "Muito Distante (> 600 km)",
-      "lat": -26.7242,
-      "lng": -53.5163,
-      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/S%C3%A3o+Miguel+do+Oeste%2C+SC%2C+Brasil"
-    },
-    {
-      "id": 92,
+      "id": 94,
       "title": "Prefeitura de Corumbaíba",
       "headline": "Prefeitura de Corumbaíba - GO abre concurso público com 838 vagas no total",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
@@ -2607,7 +2662,7 @@
       "salary_val": 11912.14,
       "deadline_str": "26/01/2027",
       "deadline_iso": "2027-01-26",
-      "days_remaining": 51,
+      "days_remaining": 50,
       "vacancies": "209 vagas",
       "details": "209 vagas até R$ 11.912,14 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2623,7 +2678,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Corumba%C3%ADba%2C+GO%2C+Brasil"
     },
     {
-      "id": 93,
+      "id": 95,
       "title": "Prefeitura de São Francisco de Goiás",
       "headline": "Prefeitura de São Francisco de Goiás - GO abre concurso público com salários de até R$ 10.500,00",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios-de-ate-10500",
@@ -2635,7 +2690,7 @@
       "salary_val": 10500.0,
       "deadline_str": "07/01/2027",
       "deadline_iso": "2027-01-07",
-      "days_remaining": 32,
+      "days_remaining": 31,
       "vacancies": "86 vagas",
       "details": "86 vagas até R$ 10.500,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2651,7 +2706,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/S%C3%A3o+Francisco+de+Goi%C3%A1s%2C+GO%2C+Brasil"
     },
     {
-      "id": 94,
+      "id": 96,
       "title": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás",
       "headline": "IFG - GO abre concurso público para técnicos-administrativos em educação",
       "link": "https://www.pciconcursos.com.br/noticias/ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao",
@@ -2663,7 +2718,7 @@
       "salary_val": 5215.39,
       "deadline_str": "23/12/2026",
       "deadline_iso": "2026-12-23",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "vacancies": "36 vagas",
       "details": "36 vagas até R$ 5.215,39 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2679,35 +2734,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Goi%C3%A1s%2C+GO%2C+Brasil"
     },
     {
-      "id": 95,
-      "title": "IDTECH - Instituto de Desenvolvimento Tecnológico e Humano",
-      "headline": "IDTECH - GO abre processo seletivo para profissionais de saúde em Rio Verde",
-      "link": "https://www.pciconcursos.com.br/noticias/idtech-go-abre-processo-seletivo-para-profissionais-de-saude-em-rio-verde",
-      "city": "Rio Verde",
-      "uf": "GO",
-      "status": "Últimos Dias",
-      "is_open": true,
-      "salary_str": "R$ 12.201,89",
-      "salary_val": 12201.89,
-      "deadline_str": "07/12/2026",
-      "deadline_iso": "2026-12-07",
-      "days_remaining": 1,
-      "vacancies": "CR",
-      "details": "Vagas até R$ 12.201,89 | Analista em Saúde | Superior",
-      "cargo_parts": [
-        "Vagas até R$ 12.201,89",
-        "Analista em Saúde",
-        "Superior"
-      ],
-      "dist_km": 685.6,
-      "dist_road_km": 857.0,
-      "distance_category": "Muito Distante (> 600 km)",
-      "lat": -17.7923,
-      "lng": -50.9192,
-      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Rio+Verde%2C+GO%2C+Brasil"
-    },
-    {
-      "id": 96,
+      "id": 97,
       "title": "Marinha do Brasil - Comando do 6º Distrito Naval",
       "headline": "Marinha do Brasil - MS abre 17 vagas e cadastro reserva para oficiais temporários em Ladário",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
@@ -2719,7 +2746,7 @@
       "salary_val": 0.0,
       "deadline_str": "11/01/2027",
       "deadline_iso": "2027-01-11",
-      "days_remaining": 36,
+      "days_remaining": 35,
       "vacancies": "17 vagas",
       "details": "17 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -2735,7 +2762,7 @@
       "maps_url": null
     },
     {
-      "id": 97,
+      "id": 98,
       "title": "Prefeitura de Guiratinga",
       "headline": "Prefeitura de Guiratinga - MT abre dois concursos públicos com 45 vagas em diversas áreas",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
@@ -2747,7 +2774,7 @@
       "salary_val": 9578.01,
       "deadline_str": "20/01/2027",
       "deadline_iso": "2027-01-20",
-      "days_remaining": 45,
+      "days_remaining": 44,
       "vacancies": "45 vagas",
       "details": "45 vagas até R$ 9.578,01 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -2763,7 +2790,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Guiratinga%2C+MT%2C+Brasil"
     },
     {
-      "id": 98,
+      "id": 99,
       "title": "Prefeitura de Barra do Garças",
       "headline": "Prefeitura de Barra do Garças - MT abre concurso público para médicos",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-para-medicos",
@@ -2775,7 +2802,7 @@
       "salary_val": 13800.0,
       "deadline_str": "07/01/2027",
       "deadline_iso": "2027-01-07",
-      "days_remaining": 32,
+      "days_remaining": 31,
       "vacancies": "6 vagas",
       "details": "6 vagas até R$ 13.800,00 | Médico | Superior",
       "cargo_parts": [
@@ -2791,7 +2818,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Barra+do+Gar%C3%A7as%2C+MT%2C+Brasil"
     },
     {
-      "id": 99,
+      "id": 100,
       "title": "Prefeitura de Novo São Joaquim",
       "headline": "Prefeitura de Novo São Joaquim - MT abre concurso com salários de até R$ 11.979,03",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979",
@@ -2803,7 +2830,7 @@
       "salary_val": 11979.03,
       "deadline_str": "04/01/2027",
       "deadline_iso": "2027-01-04",
-      "days_remaining": 29,
+      "days_remaining": 28,
       "vacancies": "266 vagas",
       "details": "266 vagas até R$ 11.979,03 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2819,7 +2846,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Novo+S%C3%A3o+Joaquim%2C+MT%2C+Brasil"
     },
     {
-      "id": 100,
+      "id": 101,
       "title": "SMS - Secretaria Municipal de Saúde de Cuiabá",
       "headline": "SMS Cuiabá - MT abre processo seletivo para formação de cadastro de reserva com salários de até R$ 10,9 mil",
       "link": "https://www.pciconcursos.com.br/noticias/sms-cuiaba-mt-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-com-salarios-de-ate-10-9-mil",
@@ -2831,7 +2858,7 @@
       "salary_val": 10980.96,
       "deadline_str": "17/12/2026",
       "deadline_iso": "2026-12-17",
-      "days_remaining": 11,
+      "days_remaining": 10,
       "vacancies": "CR",
       "details": "Vagas até R$ 10.980,96 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -2847,7 +2874,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Cuiab%C3%A1%2C+MT%2C+Brasil"
     },
     {
-      "id": 101,
+      "id": 102,
       "title": "Prefeitura de Pedra Branca do Amapari",
       "headline": "Prefeitura de Pedra Branca do Amapari - AP abre concurso público com salários de até R$ 6.000,00",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-branca-do-amapari-ap-abre-concurso-publico-com-salarios-de-ate-6000",
@@ -2859,7 +2886,7 @@
       "salary_val": 6000.0,
       "deadline_str": "23/12/2026",
       "deadline_iso": "2026-12-23",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "vacancies": "171 vagas",
       "details": "171 vagas até R$ 6.000,00 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2875,34 +2902,6 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Pedra+Branca+do+Amapari%2C+AP%2C+Brasil"
     },
     {
-      "id": 102,
-      "title": "IPAM - Instituto de Previdência e Assistência dos Servidores do Município de Porto Velho",
-      "headline": "IPAM de Porto Velho - RO abre concurso público com salários de até R$ 5.000,00",
-      "link": "https://www.pciconcursos.com.br/noticias/ipam-de-porto-velho-ro-abre-concurso-publico-com-salarios-de-ate-5000",
-      "city": "Porto Velho",
-      "uf": "RO",
-      "status": "Últimos Dias",
-      "is_open": true,
-      "salary_str": "R$ 5.000,00",
-      "salary_val": 5000.0,
-      "deadline_str": "07/12/2026",
-      "deadline_iso": "2026-12-07",
-      "days_remaining": 1,
-      "vacancies": "71 vagas",
-      "details": "71 vagas até R$ 5.000,00 | Técnico Autárquico, Analista Autárquico | Médio / Técnico / Superior",
-      "cargo_parts": [
-        "71 vagas até R$ 5.000,00",
-        "Técnico Autárquico, Analista Autárquico",
-        "Médio / Técnico / Superior"
-      ],
-      "dist_km": 2402.6,
-      "dist_road_km": 3003.2,
-      "distance_category": "Muito Distante (> 600 km)",
-      "lat": -8.76077,
-      "lng": -63.8999,
-      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Porto+Velho%2C+RO%2C+Brasil"
-    },
-    {
       "id": 103,
       "title": "Prefeitura de Santana do Acaraú",
       "headline": "Prefeitura de Santana do Acaraú - CE abre 168 vagas em concurso e seleção pública",
@@ -2915,7 +2914,7 @@
       "salary_val": 5651.22,
       "deadline_str": "04/01/2027",
       "deadline_iso": "2027-01-04",
-      "days_remaining": 29,
+      "days_remaining": 28,
       "vacancies": "168 vagas",
       "details": "168 vagas até R$ 5.651,22 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2943,7 +2942,7 @@
       "salary_val": 15000.0,
       "deadline_str": "14/12/2026",
       "deadline_iso": "2026-12-14",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "vacancies": "49 vagas",
       "details": "49 vagas até R$ 15.000,00 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2971,7 +2970,7 @@
       "salary_val": 12000.0,
       "deadline_str": "10/12/2026",
       "deadline_iso": "2026-12-10",
-      "days_remaining": 4,
+      "days_remaining": 3,
       "vacancies": "672 vagas",
       "details": "672 vagas até R$ 12.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -2993,13 +2992,13 @@
       "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-da-saude-de-senador-pompeu-ce-abre-processo-seletivo-para-diversos-cargos",
       "city": "Senador Pompeu",
       "uf": "CE",
-      "status": "Inscrições Abertas",
+      "status": "Últimos Dias",
       "is_open": true,
       "salary_str": "R$ 13.314,02",
       "salary_val": 13314.02,
       "deadline_str": "09/12/2026",
       "deadline_iso": "2026-12-09",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "vacancies": "CR",
       "details": "Vagas até R$ 13.314,02 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3027,7 +3026,7 @@
       "salary_val": 11662.98,
       "deadline_str": "04/02/2027",
       "deadline_iso": "2027-02-04",
-      "days_remaining": 60,
+      "days_remaining": 59,
       "vacancies": "446 vagas",
       "details": "446 vagas até R$ 11.662,98 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -3044,6 +3043,34 @@
     },
     {
       "id": 108,
+      "title": "UEMA - Universidade Estadual do Maranhão",
+      "headline": "UEMA - MA abre 6 editais com 32 vagas para professor substituto",
+      "link": "https://www.pciconcursos.com.br/noticias/uema-ma-abre-6-editais-com-32-vagas-para-professor-substituto",
+      "city": "Órgão Estadual (MA)",
+      "uf": "MA",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 6.886,82",
+      "salary_val": 6886.82,
+      "deadline_str": "16/12/2026",
+      "deadline_iso": "2026-12-16",
+      "days_remaining": 9,
+      "vacancies": "32 vagas",
+      "details": "32 vagas até R$ 6.886,82 | Professor Substituto | Superior",
+      "cargo_parts": [
+        "32 vagas até R$ 6.886,82",
+        "Professor Substituto",
+        "Superior"
+      ],
+      "dist_km": null,
+      "dist_road_km": null,
+      "distance_category": "Sem localização exata",
+      "lat": null,
+      "lng": null,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/%C3%93rg%C3%A3o+Estadual+%28MA%29%2C+MA%2C+Brasil"
+    },
+    {
+      "id": 109,
       "title": "Prefeitura de Santa Luzia",
       "headline": "Prefeitura de Santa Luzia - PB abre concurso público com 168 vagas em diversos níveis",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis",
@@ -3055,7 +3082,7 @@
       "salary_val": 5000.0,
       "deadline_str": "10/01/2027",
       "deadline_iso": "2027-01-10",
-      "days_remaining": 35,
+      "days_remaining": 34,
       "vacancies": "168 vagas",
       "details": "168 vagas até R$ 5.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3071,7 +3098,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Santa+Luzia%2C+PB%2C+Brasil"
     },
     {
-      "id": 109,
+      "id": 110,
       "title": "Prefeitura de Gurjão",
       "headline": "Prefeitura de Gurjão - PB abre concurso público com 40 vagas e salários de até R$ 14.000,00",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000",
@@ -3083,7 +3110,7 @@
       "salary_val": 14000.0,
       "deadline_str": "07/01/2027",
       "deadline_iso": "2027-01-07",
-      "days_remaining": 32,
+      "days_remaining": 31,
       "vacancies": "42 vagas",
       "details": "42 vagas até R$ 14.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3099,7 +3126,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Gurj%C3%A3o%2C+PB%2C+Brasil"
     },
     {
-      "id": 110,
+      "id": 111,
       "title": "Prefeitura de Baía da Traição",
       "headline": "Prefeitura de Baía da Traição - PB abre concurso público com vagas em diversos cargos",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
@@ -3111,7 +3138,7 @@
       "salary_val": 10000.0,
       "deadline_str": "16/12/2026",
       "deadline_iso": "2026-12-16",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "vacancies": "117 vagas",
       "details": "117 vagas até R$ 10.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3127,7 +3154,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Ba%C3%ADa+da+Trai%C3%A7%C3%A3o%2C+PB%2C+Brasil"
     },
     {
-      "id": 111,
+      "id": 112,
       "title": "Prefeitura de Natuba",
       "headline": "Prefeitura de Natuba - PB abre concurso público para diversos cargos",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-natuba-pb-abre-concurso-publico-para-diversos-cargos",
@@ -3139,7 +3166,7 @@
       "salary_val": 3988.96,
       "deadline_str": "13/12/2026",
       "deadline_iso": "2026-12-13",
-      "days_remaining": 7,
+      "days_remaining": 6,
       "vacancies": "141 vagas",
       "details": "141 vagas até R$ 3.988,96 | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -3155,19 +3182,19 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Natuba%2C+PB%2C+Brasil"
     },
     {
-      "id": 112,
+      "id": 113,
       "title": "Prefeitura de Parari",
       "headline": "Prefeitura de Parari - PB abre concurso público com salários de até R$ 10.000,00",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parari-pb-abre-concurso-publico-com-salarios-de-ate-10000",
       "city": "Parari",
       "uf": "PB",
-      "status": "Inscrições Abertas",
+      "status": "Últimos Dias",
       "is_open": true,
       "salary_str": "R$ 10.000,00",
       "salary_val": 10000.0,
       "deadline_str": "09/12/2026",
       "deadline_iso": "2026-12-09",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "vacancies": "29 vagas",
       "details": "29 vagas até R$ 10.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3183,7 +3210,35 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Parari%2C+PB%2C+Brasil"
     },
     {
-      "id": 113,
+      "id": 114,
+      "title": "Prefeitura de Jurema",
+      "headline": "Prefeitura de Jurema - PE abre concurso público com 113 vagas em diversos cargos",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos",
+      "city": "Jurema",
+      "uf": "PE",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 8.000,00",
+      "salary_val": 8000.0,
+      "deadline_str": "08/01/2027",
+      "deadline_iso": "2027-01-08",
+      "days_remaining": 32,
+      "vacancies": "113 vagas",
+      "details": "113 vagas até R$ 8.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
+      "cargo_parts": [
+        "113 vagas até R$ 8.000,00",
+        "Vários Cargos",
+        "Fundamental / Médio / Técnico / Superior"
+      ],
+      "dist_km": 1582.1,
+      "dist_road_km": 1977.6,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -8.70714,
+      "lng": -36.1347,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Jurema%2C+PE%2C+Brasil"
+    },
+    {
+      "id": 115,
       "title": "Prefeitura de Custódia",
       "headline": "Prefeitura de Custódia - PE abre concurso público com diversas vagas",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-custodia-pe-abre-concurso-publico-com-diversas-vagas",
@@ -3195,7 +3250,7 @@
       "salary_val": 8000.0,
       "deadline_str": "18/12/2026",
       "deadline_iso": "2026-12-18",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "vacancies": "384 vagas",
       "details": "384 vagas até R$ 8.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3211,35 +3266,63 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Cust%C3%B3dia%2C+PE%2C+Brasil"
     },
     {
-      "id": 114,
-      "title": "Prefeitura de Monsenhor Gil",
-      "headline": "Prefeitura de Monsenhor Gil - PI abre concurso com vagas para todos os níveis de escolaridade",
-      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monsenhor-gil-pi-abre-concurso-com-vagas-para-todos-os-niveis-de-escolaridade",
-      "city": "Monsenhor Gil",
+      "id": 116,
+      "title": "Prefeitura de Elesbão Veloso",
+      "headline": "Prefeitura de Elesbão Veloso - PI abre concurso público com 91 vagas e cadastro reserva",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-elesbao-veloso-pi-abre-concurso-publico-com-91-vagas-e-cadastro-reserva",
+      "city": "Elesbão Veloso",
       "uf": "PI",
-      "status": "Últimos Dias",
+      "status": "Inscrições Abertas",
       "is_open": true,
-      "salary_str": "R$ 8.000,00",
-      "salary_val": 8000.0,
-      "deadline_str": "07/12/2026",
-      "deadline_iso": "2026-12-07",
-      "days_remaining": 1,
-      "vacancies": "101 vagas",
-      "details": "101 vagas até R$ 8.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
+      "salary_str": "R$ 6.010,00",
+      "salary_val": 6010.0,
+      "deadline_str": "11/01/2027",
+      "deadline_iso": "2027-01-11",
+      "days_remaining": 35,
+      "vacancies": "91 vagas",
+      "details": "91 vagas até R$ 6.010,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
-        "101 vagas até R$ 8.000,00",
+        "91 vagas até R$ 6.010,00",
         "Vários Cargos",
         "Fundamental / Médio / Técnico / Superior"
       ],
-      "dist_km": 1640.2,
-      "dist_road_km": 2050.2,
+      "dist_km": 1578.9,
+      "dist_road_km": 1973.6,
       "distance_category": "Muito Distante (> 600 km)",
-      "lat": -5.562,
-      "lng": -42.6075,
-      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Monsenhor+Gil%2C+PI%2C+Brasil"
+      "lat": -6.19947,
+      "lng": -42.1355,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Elesb%C3%A3o+Veloso%2C+PI%2C+Brasil"
     },
     {
-      "id": 115,
+      "id": 117,
+      "title": "Prefeitura de Angical do Piauí",
+      "headline": "Prefeitura de Angical do Piauí - PI abre 31 vagas e cadastro reserva em concurso e seleção",
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-31-vagas-e-cadastro-reserva-em-concurso-e-selecao",
+      "city": "Angical do Piauí",
+      "uf": "PI",
+      "status": "Inscrições Abertas",
+      "is_open": true,
+      "salary_str": "R$ 6.000,00",
+      "salary_val": 6000.0,
+      "deadline_str": "08/01/2027",
+      "deadline_iso": "2027-01-08",
+      "days_remaining": 32,
+      "vacancies": "31 vagas",
+      "details": "31 vagas até R$ 6.000,00 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
+      "cargo_parts": [
+        "31 vagas até R$ 6.000,00",
+        "Vários Cargos",
+        "Fundamental / Médio / Técnico / Superior"
+      ],
+      "dist_km": 1580.2,
+      "dist_road_km": 1975.2,
+      "distance_category": "Muito Distante (> 600 km)",
+      "lat": -6.08786,
+      "lng": -42.74,
+      "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Angical+do+Piau%C3%AD%2C+PI%2C+Brasil"
+    },
+    {
+      "id": 118,
       "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares",
       "headline": "EBSERH - Brasil: processo seletivo oferece vagas para médicos em diversas especialidades",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-brasil-processo-seletivo-oferece-vagas-para-medicos-em-diversas-especialidades",
@@ -3251,7 +3334,7 @@
       "salary_val": 11971.07,
       "deadline_str": "18/11/2026",
       "deadline_iso": "2026-11-18",
-      "days_remaining": -18,
+      "days_remaining": -19,
       "vacancies": "80 vagas",
       "details": "80 vagas até R$ 11.971,07 | Médico | Superior",
       "cargo_parts": [
@@ -3267,7 +3350,7 @@
       "maps_url": null
     },
     {
-      "id": 116,
+      "id": 119,
       "title": "INB - Indústrias Nucleares do Brasil S.A.",
       "headline": "INB retifica concurso público para cadastro de reserva em diversas áreas de atuação",
       "link": "https://www.pciconcursos.com.br/noticias/inb-retifica-concurso-publico-para-cadastro-de-reserva-em-diversas-areas-de-atuacao",
@@ -3279,7 +3362,7 @@
       "salary_val": 8374.0,
       "deadline_str": "11/11/2026",
       "deadline_iso": "2026-11-11",
-      "days_remaining": -25,
+      "days_remaining": -26,
       "vacancies": "Cadastro de Reserva",
       "details": "Cadastro de reserva até R$ 8.374,00 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3295,7 +3378,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Resende%2C+RJ%2C+Brasil"
     },
     {
-      "id": 117,
+      "id": 120,
       "title": "Marinha do Brasil - Comando do 4º Distrito Naval",
       "headline": "Marinha do Brasil - 4º Distrito Naval abre seleção para oficiais temporários com vagas em diferentes estados",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-abre-selecao-para-oficiais-temporarios-com-vagas-em-diferentes-estados",
@@ -3307,7 +3390,7 @@
       "salary_val": 0.0,
       "deadline_str": "10/11/2026",
       "deadline_iso": "2026-11-10",
-      "days_remaining": -26,
+      "days_remaining": -27,
       "vacancies": "25 vagas",
       "details": "25 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3323,7 +3406,7 @@
       "maps_url": null
     },
     {
-      "id": 118,
+      "id": 121,
       "title": "Com1ºDN - Comando do 1º Distrito Naval da Marinha do Brasil",
       "headline": "Comando do 1º Distrito Naval - RJ/MG abre vagas para oficiais temporários de nível superior",
       "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-abre-vagas-para-oficiais-temporarios-de-nivel-superior",
@@ -3335,7 +3418,7 @@
       "salary_val": 0.0,
       "deadline_str": "10/11/2026",
       "deadline_iso": "2026-11-10",
-      "days_remaining": -26,
+      "days_remaining": -27,
       "vacancies": "171 vagas",
       "details": "171 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3351,7 +3434,7 @@
       "maps_url": null
     },
     {
-      "id": 119,
+      "id": 122,
       "title": "Exército Brasileiro - Comando da 11ª Região Militar",
       "headline": "Comando da 11ª Região Militar: processo seletivo reabre as inscrições para médicos em Brasília",
       "link": "https://www.pciconcursos.com.br/noticias/comando-da-11-regiao-militar-processo-seletivo-reabre-as-inscricoes-para-medicos-em-brasilia",
@@ -3363,7 +3446,7 @@
       "salary_val": 0.0,
       "deadline_str": "07/10/2026",
       "deadline_iso": "2026-10-07",
-      "days_remaining": -60,
+      "days_remaining": -61,
       "vacancies": "31 vagas",
       "details": "31 vagas | Médico | Superior",
       "cargo_parts": [
@@ -3379,7 +3462,7 @@
       "maps_url": null
     },
     {
-      "id": 120,
+      "id": 123,
       "title": "AgSUS - Agência Brasileira de Apoio à Gestão do SUS",
       "headline": "AgSUS retifica processo seletivo para formação de cadastro de reserva no projeto SESMT",
       "link": "https://www.pciconcursos.com.br/noticias/agsus-retifica-processo-seletivo-para-formacao-de-cadastro-de-reserva-no-projeto-sesmt",
@@ -3391,7 +3474,7 @@
       "salary_val": 10302.0,
       "deadline_str": "22/09/2026",
       "deadline_iso": "2026-09-22",
-      "days_remaining": -75,
+      "days_remaining": -76,
       "vacancies": "Cadastro de Reserva",
       "details": "Cadastro de reserva até R$ 10.302,00 | Vários Cargos | Técnico / Superior",
       "cargo_parts": [
@@ -3407,7 +3490,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Bras%C3%ADlia%2C+DF%2C+Brasil"
     },
     {
-      "id": 121,
+      "id": 124,
       "title": "Transpetro - Petrobras Transporte S.A.",
       "headline": "Transpetro publica retificações de processos seletivos para diversos cargos",
       "link": "https://www.pciconcursos.com.br/noticias/transpetro-publica-retificacoes-de-processos-seletivos-para-diversos-cargos",
@@ -3419,7 +3502,7 @@
       "salary_val": 15034.81,
       "deadline_str": "21/09/2026",
       "deadline_iso": "2026-09-21",
-      "days_remaining": -76,
+      "days_remaining": -77,
       "vacancies": "CR",
       "details": "Vagas até R$ 15.034,81 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3435,7 +3518,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Rio+de+Janeiro%2C+RJ%2C+Brasil"
     },
     {
-      "id": 122,
+      "id": 125,
       "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares",
       "headline": "EBSERH disponibiliza vagas para médicos e físicos em Brasília, Piauí e Minas Gerais",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-disponibiliza-vagas-para-medicos-e-fisicos-em-brasilia-piaui-e-minas-gerais",
@@ -3447,7 +3530,7 @@
       "salary_val": 11464.58,
       "deadline_str": "17/06/2026",
       "deadline_iso": "2026-06-17",
-      "days_remaining": -172,
+      "days_remaining": -173,
       "vacancies": "3 vagas",
       "details": "3 vagas até R$ 11.464,58 | Físico, Médico | Superior",
       "cargo_parts": [
@@ -3463,7 +3546,7 @@
       "maps_url": null
     },
     {
-      "id": 123,
+      "id": 126,
       "title": "ESFCex - Escola de Saúde e Formação Complementar do Exército",
       "headline": "ESFCEx abre concurso para admissão ao Curso de Formação de Oficiais do Serviço de Saúde 2027",
       "link": "https://www.pciconcursos.com.br/noticias/esfcex-abre-concurso-para-admissao-ao-curso-de-formacao-de-oficiais-do-servico-de-saude-2027",
@@ -3475,7 +3558,7 @@
       "salary_val": 0.0,
       "deadline_str": "12/06/2026",
       "deadline_iso": "2026-06-12",
-      "days_remaining": -177,
+      "days_remaining": -178,
       "vacancies": "168 vagas",
       "details": "168 vagas | Médico, Farmacêutico, Dentista | Superior",
       "cargo_parts": [
@@ -3491,7 +3574,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Salvador%2C+BA%2C+Brasil"
     },
     {
-      "id": 124,
+      "id": 127,
       "title": "ESFCEx - Escola de Saúde e Formação Complementar do Exército",
       "headline": "ESFCEx - BA: Seleção para Oficiais oferece vagas em diversas especialidades de nível superior",
       "link": "https://www.pciconcursos.com.br/noticias/esfcex-ba-selecao-para-oficiais-oferece-vagas-em-diversas-especialidades-de-nivel-superior",
@@ -3503,7 +3586,7 @@
       "salary_val": 0.0,
       "deadline_str": "12/06/2026",
       "deadline_iso": "2026-06-12",
-      "days_remaining": -177,
+      "days_remaining": -178,
       "vacancies": "180 vagas",
       "details": "180 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3519,7 +3602,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Salvador%2C+BA%2C+Brasil"
     },
     {
-      "id": 125,
+      "id": 128,
       "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares",
       "headline": "EBSERH abre processo seletivo para médicos em hospitais da Rede HU Brasil",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-abre-processo-seletivo-para-medicos-em-hospitais-da-rede-hu-brasil",
@@ -3531,7 +3614,7 @@
       "salary_val": 11464.58,
       "deadline_str": "11/06/2026",
       "deadline_iso": "2026-06-11",
-      "days_remaining": -178,
+      "days_remaining": -179,
       "vacancies": "110 vagas",
       "details": "110 vagas até R$ 11.464,58 | Médico | Superior",
       "cargo_parts": [
@@ -3547,7 +3630,7 @@
       "maps_url": null
     },
     {
-      "id": 126,
+      "id": 129,
       "title": "Marinha do Brasil",
       "headline": "Marinha do Brasil abre Concurso Nacional para cargos de nível superior em diversas áreas",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-abre-concurso-nacional-para-cargos-de-nivel-superior-em-diversas-areas",
@@ -3559,7 +3642,7 @@
       "salary_val": 9663.6,
       "deadline_str": "08/04/2026",
       "deadline_iso": "2026-04-08",
-      "days_remaining": -242,
+      "days_remaining": -243,
       "vacancies": "CR",
       "details": "Vagas até R$ 9.663,60 | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3575,7 +3658,7 @@
       "maps_url": null
     },
     {
-      "id": 127,
+      "id": 130,
       "title": "Aeronáutica - Comando da Aeronáutica",
       "headline": "Comando da Aeronáutica abre exame de admissão com 272 vagas para oficiais",
       "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-abre-exame-de-admissao-com-272-vagas-para-oficiais",
@@ -3587,7 +3670,7 @@
       "salary_val": 0.0,
       "deadline_str": "13/03/2026",
       "deadline_iso": "2026-03-13",
-      "days_remaining": -268,
+      "days_remaining": -269,
       "vacancies": "272 vagas",
       "details": "272 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3603,7 +3686,7 @@
       "maps_url": null
     },
     {
-      "id": 128,
+      "id": 131,
       "title": "EMGEPRON - Empresa Gerencial de Projetos Navais",
       "headline": "EMGEPRON anuncia a abertura de Concurso Público com diversos cargos",
       "link": "https://www.pciconcursos.com.br/noticias/emgepron-anuncia-a-abertura-de-concurso-publico-com-diversos-cargos",
@@ -3615,7 +3698,7 @@
       "salary_val": 12302.0,
       "deadline_str": "23/02/2026",
       "deadline_iso": "2026-02-23",
-      "days_remaining": -286,
+      "days_remaining": -287,
       "vacancies": "12 vagas",
       "details": "12 vagas até R$ 12.302,00 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3631,7 +3714,7 @@
       "maps_url": null
     },
     {
-      "id": 129,
+      "id": 132,
       "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares",
       "headline": "EBSERH - Abre um novo Concurso Público com 152 vagas para Médicos",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-abre-um-novo-concurso-publico-com-152-vagas-para-medicos",
@@ -3643,7 +3726,7 @@
       "salary_val": 19107.31,
       "deadline_str": "30/01/2026",
       "deadline_iso": "2026-01-30",
-      "days_remaining": -310,
+      "days_remaining": -311,
       "vacancies": "152 vagas",
       "details": "152 vagas até R$ 19.107,31 | Médico | Superior",
       "cargo_parts": [
@@ -3659,7 +3742,7 @@
       "maps_url": null
     },
     {
-      "id": 130,
+      "id": 133,
       "title": "AgSUS - Agência Brasileira de Apoio à Gestão do SUS",
       "headline": "AgSUS reabre Processo Seletivo com diversas oportunidades",
       "link": "https://www.pciconcursos.com.br/noticias/agsus-reabre-processo-seletivo-com-diversas-oportunidades",
@@ -3671,7 +3754,7 @@
       "salary_val": 12497.63,
       "deadline_str": "22/01/2026",
       "deadline_iso": "2026-01-22",
-      "days_remaining": -318,
+      "days_remaining": -319,
       "vacancies": "59 vagas",
       "details": "59 vagas até R$ 12.497,63 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3687,7 +3770,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Bras%C3%ADlia%2C+DF%2C+Brasil"
     },
     {
-      "id": 131,
+      "id": 134,
       "title": "CRIS - Consórcio Regional Intermunicipal de Saúde",
       "headline": "CRIS divulgou Concurso Público para cargo de Médico PSF",
       "link": "https://www.pciconcursos.com.br/noticias/cris-divulgou-concurso-publico-para-cargo-de-medico-psf",
@@ -3699,7 +3782,7 @@
       "salary_val": 16544.65,
       "deadline_str": "18/01/2026",
       "deadline_iso": "2026-01-18",
-      "days_remaining": -322,
+      "days_remaining": -323,
       "vacancies": "1 vagas",
       "details": "1 vaga até R$ 16.544,65 | Médico PSF | Superior",
       "cargo_parts": [
@@ -3715,7 +3798,7 @@
       "maps_url": null
     },
     {
-      "id": 132,
+      "id": 135,
       "title": "Com 2ºDN - Comando do 2º Distrito Naval",
       "headline": "Comando do 2º Distrito Naval da Marinha do Brasil abre inscrições para dois editais de Processo Seletivo",
       "link": "https://www.pciconcursos.com.br/noticias/comando-do-2-distrito-naval-da-marinha-do-brasil-abre-inscricoes-para-dois-editais-de-processo-seletivo",
@@ -3727,7 +3810,7 @@
       "salary_val": 0.0,
       "deadline_str": "08/01/2026",
       "deadline_iso": "2026-01-08",
-      "days_remaining": -332,
+      "days_remaining": -333,
       "vacancies": "18 vagas",
       "details": "18 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3743,7 +3826,7 @@
       "maps_url": null
     },
     {
-      "id": 133,
+      "id": 136,
       "title": "Com 7ºDN - Comando do 7º Distrito Naval",
       "headline": "Comando do 7º Distrito Naval da Marinha do Brasil abre inscrições para dois editais de Processo Seletivo",
       "link": "https://www.pciconcursos.com.br/noticias/comando-do-7-distrito-naval-da-marinha-do-brasil-abre-inscricoes-para-dois-editais-de-processo-seletivo",
@@ -3755,7 +3838,7 @@
       "salary_val": 0.0,
       "deadline_str": "08/01/2026",
       "deadline_iso": "2026-01-08",
-      "days_remaining": -332,
+      "days_remaining": -333,
       "vacancies": "32 vagas",
       "details": "32 vagas | Vários Cargos | Técnico / Superior",
       "cargo_parts": [
@@ -3771,7 +3854,7 @@
       "maps_url": null
     },
     {
-      "id": 134,
+      "id": 137,
       "title": "FESF-SUS - Fundação Estadual de Saúde da Família",
       "headline": "FESF-SUS abre edital de Processo Seletivo para cargo de Médico",
       "link": "https://www.pciconcursos.com.br/noticias/fesf-sus-abre-edital-de-processo-seletivo-para-cargo-de-medico",
@@ -3783,7 +3866,7 @@
       "salary_val": 2122.95,
       "deadline_str": "12/12/2025",
       "deadline_iso": "2025-12-12",
-      "days_remaining": -359,
+      "days_remaining": -360,
       "vacancies": "3 vagas",
       "details": "3 vagas até R$ 2122,95 | Médico | Superior",
       "cargo_parts": [
@@ -3799,7 +3882,7 @@
       "maps_url": null
     },
     {
-      "id": 135,
+      "id": 138,
       "title": "CAIXA - Caixa Econômica Federal",
       "headline": "Caixa Econômica Federal retifica Concurso Público nacional com 184 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/caixa-economica-federal-retifica-concurso-publico-nacional-com-184-vagas",
@@ -3811,7 +3894,7 @@
       "salary_val": 16495.0,
       "deadline_str": "08/12/2025",
       "deadline_iso": "2025-12-08",
-      "days_remaining": -363,
+      "days_remaining": -364,
       "vacancies": "184 vagas",
       "details": "184 vagas até R$ 16.495,00 | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3827,7 +3910,7 @@
       "maps_url": null
     },
     {
-      "id": 136,
+      "id": 139,
       "title": "Amazul - Amazônia Azul Tecnologias de Defesa S.A.",
       "headline": "Amazul publica retificação de Concurso Público",
       "link": "https://www.pciconcursos.com.br/noticias/amazul-publica-retificacao-de-concurso-publico",
@@ -3839,7 +3922,7 @@
       "salary_val": 9739.1,
       "deadline_str": "17/11/2025",
       "deadline_iso": "2025-11-17",
-      "days_remaining": -384,
+      "days_remaining": -385,
       "vacancies": "59 vagas",
       "details": "59 vagas até R$ 9739,10 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -3855,7 +3938,7 @@
       "maps_url": null
     },
     {
-      "id": 137,
+      "id": 140,
       "title": "IDTECH - Instituto de Desenvolvimento Tecnológico e Humano",
       "headline": "IDTECH abre edital de Processo Seletivo para cargos de nível superior",
       "link": "https://www.pciconcursos.com.br/noticias/idtech-abre-edital-de-processo-seletivo-para-cargos-de-nivel-superior",
@@ -3867,7 +3950,7 @@
       "salary_val": 11511.22,
       "deadline_str": "06/11/2025",
       "deadline_iso": "2025-11-06",
-      "days_remaining": -395,
+      "days_remaining": -396,
       "vacancies": "2 vagas",
       "details": "2 vagas até R$ 11.511,22 | Analista em Saúde | Superior",
       "cargo_parts": [
@@ -3883,7 +3966,7 @@
       "maps_url": null
     },
     {
-      "id": 138,
+      "id": 141,
       "title": "4ª RM - 4ª Região Militar (Exército Brasileiro)",
       "headline": "Exército Brasileiro abre Processo Seletivo para cargo de Médico Dermatologista e Psiquiatra",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-abre-processo-seletivo-para-cargo-de-medico-dermatologista-e-psiquiatra",
@@ -3895,7 +3978,7 @@
       "salary_val": 0.0,
       "deadline_str": "06/11/2025",
       "deadline_iso": "2025-11-06",
-      "days_remaining": -395,
+      "days_remaining": -396,
       "vacancies": "CR",
       "details": "Vagas | Médico Dermatologista, Psiquiatra | Superior",
       "cargo_parts": [
@@ -3911,7 +3994,7 @@
       "maps_url": null
     },
     {
-      "id": 139,
+      "id": 142,
       "title": "Marinha do Brasil - Comando do 1º Distrito Naval",
       "headline": "Marinha do Brasil informa abertura de Processo Seletivo com diversas vagas",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-informa-abertura-de-processo-seletivo-com-diversas-vagas",
@@ -3923,7 +4006,7 @@
       "salary_val": 0.0,
       "deadline_str": "20/10/2025",
       "deadline_iso": "2025-10-20",
-      "days_remaining": -412,
+      "days_remaining": -413,
       "vacancies": "24 vagas",
       "details": "24 vagas | Oficial de 3º Classe da Reserva da Marinha (RM3) | Superior",
       "cargo_parts": [
@@ -3939,7 +4022,7 @@
       "maps_url": null
     },
     {
-      "id": 140,
+      "id": 143,
       "title": "Concurso Nacional Unificado - CNU",
       "headline": "Governo Federal abre inscrições para nova edição do Concurso Público Nacional Unificado",
       "link": "https://www.pciconcursos.com.br/noticias/governo-federal-abre-inscricoes-para-nova-edicao-do-concurso-publico-nacional-unificado",
@@ -3951,7 +4034,7 @@
       "salary_val": 17726.42,
       "deadline_str": "20/07/2025",
       "deadline_iso": "2025-07-20",
-      "days_remaining": -504,
+      "days_remaining": -505,
       "vacancies": "652 vagas",
       "details": "3.652 vagas até R$ 17.726,42 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -3967,7 +4050,7 @@
       "maps_url": null
     },
     {
-      "id": 141,
+      "id": 144,
       "title": "Exército Brasileiro",
       "headline": "Exército Brasileiro retifica edital com 168 vagas para Curso de Formação de Oficiais do Serviço de Saúde",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-retifica-edital-com-168-vagas-para-curso-de-formacao-de-oficiais-do-servico-de-saude",
@@ -3979,7 +4062,7 @@
       "salary_val": 0.0,
       "deadline_str": "20/06/2025",
       "deadline_iso": "2025-06-20",
-      "days_remaining": -534,
+      "days_remaining": -535,
       "vacancies": "165 vagas",
       "details": "165 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -3995,7 +4078,7 @@
       "maps_url": null
     },
     {
-      "id": 142,
+      "id": 145,
       "title": "GHC - Grupo Hospitalar Conceição",
       "headline": "Grupo Hospitalar Conceição - RS divulga retificações de Concursos Públicos",
       "link": "https://www.pciconcursos.com.br/noticias/grupo-hospitalar-conceicao-rs-divulga-retificacoes-de-concursos-publicos",
@@ -4007,7 +4090,7 @@
       "salary_val": 28406.4,
       "deadline_str": "17/06/2025",
       "deadline_iso": "2025-06-17",
-      "days_remaining": -537,
+      "days_remaining": -538,
       "vacancies": "CR",
       "details": "Vagas até R$ 28.406,40 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4023,7 +4106,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/%C3%93rg%C3%A3o+Estadual+%28RS%29%2C+RS%2C+Brasil"
     },
     {
-      "id": 143,
+      "id": 146,
       "title": "IMIP - Instituto de Medicina Integral Professor Fernando Figueira",
       "headline": "IMIP lança edital de Processo Seletivo com duas vagas",
       "link": "https://www.pciconcursos.com.br/noticias/imip-lanca-edital-de-processo-seletivo-com-duas-vagas",
@@ -4035,7 +4118,7 @@
       "salary_val": 17700.0,
       "deadline_str": "10/06/2025",
       "deadline_iso": "2025-06-10",
-      "days_remaining": -544,
+      "days_remaining": -545,
       "vacancies": "2 vagas",
       "details": "2 vagas até R$ 17.700,00 | Médico, Psicólogo | Superior",
       "cargo_parts": [
@@ -4051,7 +4134,7 @@
       "maps_url": null
     },
     {
-      "id": 144,
+      "id": 147,
       "title": "Polícia Federal",
       "headline": "Polícia Federal reabre edital de Concurso Público com 192 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/policia-federal-reabre-edital-de-concurso-publico-com-192-vagas",
@@ -4063,7 +4146,7 @@
       "salary_val": 11070.93,
       "deadline_str": "23/05/2025",
       "deadline_iso": "2025-05-23",
-      "days_remaining": -562,
+      "days_remaining": -563,
       "vacancies": "192 vagas",
       "details": "192 vagas até R$ 11.070,93 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -4079,7 +4162,7 @@
       "maps_url": null
     },
     {
-      "id": 145,
+      "id": 148,
       "title": "Marinha do Brasil",
       "headline": "Marinha do Brasil abre seis novos Concursos Públicos",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-abre-seis-novos-concursos-publicos",
@@ -4091,7 +4174,7 @@
       "salary_val": 9070.6,
       "deadline_str": "14/05/2025",
       "deadline_iso": "2025-05-14",
-      "days_remaining": -571,
+      "days_remaining": -572,
       "vacancies": "174 vagas",
       "details": "174 vagas até R$ 9070,60 | Cirurgião-Dentista, Capelães Navais, Engenheiros | Superior",
       "cargo_parts": [
@@ -4107,7 +4190,7 @@
       "maps_url": null
     },
     {
-      "id": 146,
+      "id": 149,
       "title": "NAV BRASIL - Serviços de Navegação Aérea S.A.",
       "headline": "NAV Brasil divulga edital de Processo Seletivo",
       "link": "https://www.pciconcursos.com.br/noticias/nav-brasil-divulga-edital-de-processo-seletivo",
@@ -4119,7 +4202,7 @@
       "salary_val": 10302.0,
       "deadline_str": "03/04/2025",
       "deadline_iso": "2025-04-03",
-      "days_remaining": -612,
+      "days_remaining": -613,
       "vacancies": "93 vagas",
       "details": "93 vagas até R$ 10.302,00 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4135,7 +4218,7 @@
       "maps_url": null
     },
     {
-      "id": 147,
+      "id": 150,
       "title": "Ebserh - (HU-UFGD)",
       "headline": "EBSERH abre inscrições para Processo Seletivo com cargo de Médico",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-abre-inscricoes-para-processo-seletivo-com-cargo-de-medico",
@@ -4147,7 +4230,7 @@
       "salary_val": 10787.12,
       "deadline_str": "02/04/2025",
       "deadline_iso": "2025-04-02",
-      "days_remaining": -613,
+      "days_remaining": -614,
       "vacancies": "1 vagas",
       "details": "1 vaga até R$ 10.787,12 | Médico Oftalmologia | Superior",
       "cargo_parts": [
@@ -4163,7 +4246,7 @@
       "maps_url": null
     },
     {
-      "id": 148,
+      "id": 151,
       "title": "Aeronáutica (EA CADAR/ CAFAR / CAMAR / EAOAP/ EAOEAR e EIAC)",
       "headline": "Aeronáutica divulga novo Processo Seletivo com 345 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/aeronautica-divulga-novo-processo-seletivo-com-345-vagas",
@@ -4175,7 +4258,7 @@
       "salary_val": 0.0,
       "deadline_str": "17/03/2025",
       "deadline_iso": "2025-03-17",
-      "days_remaining": -629,
+      "days_remaining": -630,
       "vacancies": "345 vagas",
       "details": "345 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4191,7 +4274,7 @@
       "maps_url": null
     },
     {
-      "id": 149,
+      "id": 152,
       "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares",
       "headline": "EBSERH retifica Certame para contratação de 198 médicos",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-retifica-certame-para-contratacao-de-198-medicos",
@@ -4203,7 +4286,7 @@
       "salary_val": 17978.62,
       "deadline_str": "20/01/2025",
       "deadline_iso": "2025-01-20",
-      "days_remaining": -685,
+      "days_remaining": -686,
       "vacancies": "198 vagas",
       "details": "198 vagas até R$ 17.978,62 | Médicos | Superior",
       "cargo_parts": [
@@ -4219,7 +4302,7 @@
       "maps_url": null
     },
     {
-      "id": 150,
+      "id": 153,
       "title": "Marinha do Brasil - 1º Distrito Naval",
       "headline": "Marinha do Brasil: Com1ºDN retifica dois Processos Seletivos para Oficiais Temporários",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com1-dn-retifica-dois-processos-seletivos-para-oficiais-temporarios",
@@ -4231,7 +4314,7 @@
       "salary_val": 0.0,
       "deadline_str": "10/01/2025",
       "deadline_iso": "2025-01-10",
-      "days_remaining": -695,
+      "days_remaining": -696,
       "vacancies": "276 vagas",
       "details": "276 vagas | Oficiais Temporários | Superior",
       "cargo_parts": [
@@ -4247,7 +4330,7 @@
       "maps_url": null
     },
     {
-      "id": 151,
+      "id": 154,
       "title": "MPS - Ministério da Previdência Social",
       "headline": "MPS retifica Concurso Público para Perito Médico Federal",
       "link": "https://www.pciconcursos.com.br/noticias/mps-retifica-concurso-publico-para-perito-medico-federal",
@@ -4259,7 +4342,7 @@
       "salary_val": 14166.99,
       "deadline_str": "09/01/2025",
       "deadline_iso": "2025-01-09",
-      "days_remaining": -696,
+      "days_remaining": -697,
       "vacancies": "250 vagas",
       "details": "250 vagas até R$ 14.166,99 | Perito Médico Federal | Superior",
       "cargo_parts": [
@@ -4275,7 +4358,7 @@
       "maps_url": null
     },
     {
-      "id": 152,
+      "id": 155,
       "title": "Marinha do Brasil - 2º Distrito Naval",
       "headline": "Marinha do Brasil: Com2ºDN divulga dois Processos Seletivos para Oficiais Temporários",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-divulga-dois-processos-seletivos-para-oficiais-temporarios",
@@ -4287,7 +4370,7 @@
       "salary_val": 0.0,
       "deadline_str": "06/01/2025",
       "deadline_iso": "2025-01-06",
-      "days_remaining": -699,
+      "days_remaining": -700,
       "vacancies": "43 vagas",
       "details": "43 vagas | Oficiais Temporários | Superior",
       "cargo_parts": [
@@ -4303,7 +4386,7 @@
       "maps_url": null
     },
     {
-      "id": 153,
+      "id": 156,
       "title": "GHC - Grupo Hospitalar Conceição",
       "headline": "GHC retifica Concurso Público para profissionais de níveis técnico e superior",
       "link": "https://www.pciconcursos.com.br/noticias/ghc-retifica-concurso-publico-para-profissionais-de-niveis-tecnico-e-superior",
@@ -4315,7 +4398,7 @@
       "salary_val": 28903.6,
       "deadline_str": "24/10/2024",
       "deadline_iso": "2024-10-24",
-      "days_remaining": -773,
+      "days_remaining": -774,
       "vacancies": "CR",
       "details": "Vagas até R$ 28.903,60 | Vários Cargos | Técnico / Superior",
       "cargo_parts": [
@@ -4331,7 +4414,7 @@
       "maps_url": null
     },
     {
-      "id": 154,
+      "id": 157,
       "title": "CONSAD - Consórcio Interestadual e Intermunicipal de Municípios",
       "headline": "CONSAD divulga Processo Seletivo para profissionais de níveis médio e superior",
       "link": "https://www.pciconcursos.com.br/noticias/consad-divulga-processo-seletivo-para-profissionais-de-niveis-medio-e-superior",
@@ -4343,7 +4426,7 @@
       "salary_val": 6326.31,
       "deadline_str": "17/10/2024",
       "deadline_iso": "2024-10-17",
-      "days_remaining": -780,
+      "days_remaining": -781,
       "vacancies": "1 vagas",
       "details": "1 vaga até R$ 6326,31 | Médico Veterinário, Agente Administrativo | Médio / Superior",
       "cargo_parts": [
@@ -4359,7 +4442,7 @@
       "maps_url": null
     },
     {
-      "id": 155,
+      "id": 158,
       "title": "DATAPREV - Emp. de Tecnologia e Inf. da Previdência Social",
       "headline": "Dataprev realiza Concurso Público com 2.145 vagas de níveis médio e superior",
       "link": "https://www.pciconcursos.com.br/noticias/dataprev-realiza-concurso-publico-com-2145-vagas-de-niveis-medio-e-superior",
@@ -4371,7 +4454,7 @@
       "salary_val": 9173.62,
       "deadline_str": "03/10/2024",
       "deadline_iso": "2024-10-03",
-      "days_remaining": -794,
+      "days_remaining": -795,
       "vacancies": "236 vagas",
       "details": "236 vagas até R$ 9173,62 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -4387,7 +4470,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Bras%C3%ADlia%2C+DF%2C+Brasil"
     },
     {
-      "id": 156,
+      "id": 159,
       "title": "Correios - Empresa Brasileira de Correios e Telégrafos",
       "headline": "Correios: Concurso Público com 33 vagas para diversos estados é retificado",
       "link": "https://www.pciconcursos.com.br/noticias/correios-concurso-publico-com-33-vagas-para-diversos-estados-e-retificado",
@@ -4399,7 +4482,7 @@
       "salary_val": 6872.48,
       "deadline_str": "08/09/2024",
       "deadline_iso": "2024-09-08",
-      "days_remaining": -819,
+      "days_remaining": -820,
       "vacancies": "33 vagas",
       "details": "33 vagas até R$ 6872,48 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4415,7 +4498,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Bras%C3%ADlia%2C+DF%2C+Brasil"
     },
     {
-      "id": 157,
+      "id": 160,
       "title": "GHC - Grupo Hospitalar Conceição",
       "headline": "GHC informa abertura de novo edital de Concurso Público",
       "link": "https://www.pciconcursos.com.br/noticias/ghc-informa-abertura-de-novo-edital-de-concurso-publico",
@@ -4427,7 +4510,7 @@
       "salary_val": 27874.0,
       "deadline_str": "19/08/2024",
       "deadline_iso": "2024-08-19",
-      "days_remaining": -839,
+      "days_remaining": -840,
       "vacancies": "CR",
       "details": "Vagas até R$ 27.874,00 | Vários Cargos | Fundamental / Superior",
       "cargo_parts": [
@@ -4443,7 +4526,7 @@
       "maps_url": null
     },
     {
-      "id": 158,
+      "id": 161,
       "title": "Exército Brasileiro - 11ª Região Militar",
       "headline": "Exército Brasileiro: 11ª Região Militar retifica 10 editais de Processos Seletivos",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-11-regiao-militar-retifica-10-editais-de-processos-seletivos",
@@ -4455,7 +4538,7 @@
       "salary_val": 0.0,
       "deadline_str": "29/07/2024",
       "deadline_iso": "2024-07-29",
-      "days_remaining": -860,
+      "days_remaining": -861,
       "vacancies": "187 vagas",
       "details": "187 vagas | Serviço Militar Temporário | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4471,7 +4554,7 @@
       "maps_url": null
     },
     {
-      "id": 159,
+      "id": 162,
       "title": "Exército Brasileiro",
       "headline": "Exército Brasileiro retifica dois editais de Concursos Públicos com 210 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-retifica-dois-editais-de-concursos-publicos-com-210-vagas",
@@ -4483,7 +4566,7 @@
       "salary_val": 0.0,
       "deadline_str": "14/06/2024",
       "deadline_iso": "2024-06-14",
-      "days_remaining": -905,
+      "days_remaining": -906,
       "vacancies": "210 vagas",
       "details": "210 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4499,7 +4582,7 @@
       "maps_url": null
     },
     {
-      "id": 160,
+      "id": 163,
       "title": "GHC - Grupo Hospitalar Conceição",
       "headline": "GHC publica uma retificação do novo edital de Processo Seletivo",
       "link": "https://www.pciconcursos.com.br/noticias/ghc-publica-uma-retificacao-do-novo-edital-de-processo-seletivo",
@@ -4511,7 +4594,7 @@
       "salary_val": 19385.1,
       "deadline_str": "31/05/2024",
       "deadline_iso": "2024-05-31",
-      "days_remaining": -919,
+      "days_remaining": -920,
       "vacancies": "CR",
       "details": "Vagas até R$ 19.385,10 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4527,7 +4610,7 @@
       "maps_url": null
     },
     {
-      "id": 161,
+      "id": 164,
       "title": "Exército Brasileiro - 12ª Região Militar",
       "headline": "Exército Brasileiro: 12ª RM anuncia abertura de um novo Processo Seletivo",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-12-rm-anuncia-abertura-de-um-novo-processo-seletivo",
@@ -4539,7 +4622,7 @@
       "salary_val": 0.0,
       "deadline_str": "29/05/2024",
       "deadline_iso": "2024-05-29",
-      "days_remaining": -921,
+      "days_remaining": -922,
       "vacancies": "CR",
       "details": "Vagas | Médicos | Superior",
       "cargo_parts": [
@@ -4555,7 +4638,7 @@
       "maps_url": null
     },
     {
-      "id": 162,
+      "id": 165,
       "title": "Marinha do Brasil",
       "headline": "Marinha do Brasil retifica um dos editais de quatro Concursos Públicos com 60 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-retifica-um-dos-editais-de-quatro-concursos-publicos-com-60-vagas",
@@ -4567,7 +4650,7 @@
       "salary_val": 9070.6,
       "deadline_str": "08/05/2024",
       "deadline_iso": "2024-05-08",
-      "days_remaining": -942,
+      "days_remaining": -943,
       "vacancies": "60 vagas",
       "details": "60 vagas até R$ 9070,60 | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4583,7 +4666,7 @@
       "maps_url": null
     },
     {
-      "id": 163,
+      "id": 166,
       "title": "Comando da Aeronáutica",
       "headline": "Comando da Aeronáutica divulga cinco novos Processos Seletivos",
       "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-divulga-cinco-novos-processos-seletivos",
@@ -4595,7 +4678,7 @@
       "salary_val": 0.0,
       "deadline_str": "25/04/2024",
       "deadline_iso": "2024-04-25",
-      "days_remaining": -955,
+      "days_remaining": -956,
       "vacancies": "CR",
       "details": "Vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4611,7 +4694,7 @@
       "maps_url": null
     },
     {
-      "id": 164,
+      "id": 167,
       "title": "Caixa Econômica Federal",
       "headline": "Caixa retifica dois editais do novo Concursos Públicos com 4050 oportunidades",
       "link": "https://www.pciconcursos.com.br/noticias/caixa-retifica-dois-editais-do-novo-concursos-publicos-com-4050-oportunidades",
@@ -4623,7 +4706,7 @@
       "salary_val": 14915.0,
       "deadline_str": "25/03/2024",
       "deadline_iso": "2024-03-25",
-      "days_remaining": -986,
+      "days_remaining": -987,
       "vacancies": "4050 vagas",
       "details": "4050 vagas até R$ 14.915,00 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -4639,7 +4722,7 @@
       "maps_url": null
     },
     {
-      "id": 165,
+      "id": 168,
       "title": "NAV Brasil Serviços de Navegação Aérea S/A",
       "headline": "NAV Brasil retifica edital de Processo Seletivo com 68 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/nav-brasil-retifica-edital-de-processo-seletivo-com-68-vagas",
@@ -4651,7 +4734,7 @@
       "salary_val": 10302.0,
       "deadline_str": "18/03/2024",
       "deadline_iso": "2024-03-18",
-      "days_remaining": -993,
+      "days_remaining": -994,
       "vacancies": "68 vagas",
       "details": "68 vagas até R$ 10.302,00 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4667,7 +4750,7 @@
       "maps_url": null
     },
     {
-      "id": 166,
+      "id": 169,
       "title": "Comando da Aeronáutica",
       "headline": "Comando da Aeronáutica anuncia cinco novos editais de exames de admissão com 207 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-anuncia-cinco-novos-editais-de-exames-de-admissao-com-207-vagas",
@@ -4679,7 +4762,7 @@
       "salary_val": 0.0,
       "deadline_str": "11/03/2024",
       "deadline_iso": "2024-03-11",
-      "days_remaining": -1000,
+      "days_remaining": -1001,
       "vacancies": "207 vagas",
       "details": "207 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4695,7 +4778,7 @@
       "maps_url": null
     },
     {
-      "id": 167,
+      "id": 170,
       "title": "FIOCRUZ - Fundação Oswaldo Cruz",
       "headline": "Fiocruz retifica um dos três Concursos Público publicados",
       "link": "https://www.pciconcursos.com.br/noticias/fiocruz-retifica-um-dos-tres-concursos-publico-publicados",
@@ -4707,7 +4790,7 @@
       "salary_val": 12233.7,
       "deadline_str": "05/03/2024",
       "deadline_iso": "2024-03-05",
-      "days_remaining": -1006,
+      "days_remaining": -1007,
       "vacancies": "300 vagas",
       "details": "300 vagas até R$ 12.233,70 | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4723,7 +4806,7 @@
       "maps_url": null
     },
     {
-      "id": 168,
+      "id": 171,
       "title": "IMBEL - Indústria de Material Bélico do Brasil",
       "headline": "IMBEL retifica Concurso Público com remunerações de até R$ 10,8 mil",
       "link": "https://www.pciconcursos.com.br/noticias/imbel-retifica-concurso-publico-com-remuneracoes-de-ate-10-8-mil",
@@ -4735,7 +4818,7 @@
       "salary_val": 10838.67,
       "deadline_str": "19/02/2024",
       "deadline_iso": "2024-02-19",
-      "days_remaining": -1021,
+      "days_remaining": -1022,
       "vacancies": "CR",
       "details": "Vagas até R$ 10.838,67 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4751,7 +4834,7 @@
       "maps_url": null
     },
     {
-      "id": 169,
+      "id": 172,
       "title": "Concurso Público Nacional Unificado",
       "headline": "Concurso Público Nacional Unificado com 6.640 vagas é retificado",
       "link": "https://www.pciconcursos.com.br/noticias/concurso-publico-nacional-unificado-com-6640-vagas-e-retificado",
@@ -4763,7 +4846,7 @@
       "salary_val": 22921.71,
       "deadline_str": "09/02/2024",
       "deadline_iso": "2024-02-09",
-      "days_remaining": -1031,
+      "days_remaining": -1032,
       "vacancies": "640 vagas",
       "details": "6.640 vagas até R$ 22.921,71 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4779,7 +4862,7 @@
       "maps_url": null
     },
     {
-      "id": 170,
+      "id": 173,
       "title": "Rede SARAH de Hospitais de Reabilitação",
       "headline": "Rede Sarah e APS divulgam cinco Processos Seletivos para Médicos",
       "link": "https://www.pciconcursos.com.br/noticias/rede-sarah-e-aps-divulgam-cinco-processos-seletivos-para-medicos",
@@ -4791,7 +4874,7 @@
       "salary_val": 36914.91,
       "deadline_str": "21/12/2023",
       "deadline_iso": "2023-12-21",
-      "days_remaining": -1081,
+      "days_remaining": -1082,
       "vacancies": "23 vagas",
       "details": "23 vagas até R$ 36.914,91 | Médicos | Superior",
       "cargo_parts": [
@@ -4807,7 +4890,7 @@
       "maps_url": null
     },
     {
-      "id": 171,
+      "id": 174,
       "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares",
       "headline": "EBSERH anuncia nova retificação de um dos editais de Concursos Públicos com mais de 690 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-anuncia-nova-retificacao-de-um-dos-editais-de-concursos-publicos-com-mais-de-690-vagas",
@@ -4819,7 +4902,7 @@
       "salary_val": 12524.35,
       "deadline_str": "31/10/2023",
       "deadline_iso": "2023-10-31",
-      "days_remaining": -1132,
+      "days_remaining": -1133,
       "vacancies": "693 vagas",
       "details": "693 vagas até R$ 12.524,35 | Vários Cargos | Médio / Técnico / Superior",
       "cargo_parts": [
@@ -4835,7 +4918,7 @@
       "maps_url": null
     },
     {
-      "id": 172,
+      "id": 175,
       "title": "Câmara dos Deputados",
       "headline": "Câmara dos Deputados retifica um dos quatro Concursos Públicos com 749 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/camara-dos-deputados-retifica-um-dos-quatro-concursos-publicos-com-749-vagas",
@@ -4847,7 +4930,7 @@
       "salary_val": 34812.19,
       "deadline_str": "04/10/2023",
       "deadline_iso": "2023-10-04",
-      "days_remaining": -1159,
+      "days_remaining": -1160,
       "vacancies": "140 vagas",
       "details": "140 vagas até R$ 34.812,19 | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4863,7 +4946,7 @@
       "maps_url": null
     },
     {
-      "id": 173,
+      "id": 176,
       "title": "DATAPREV - Emp. de Tecnologia e Inf. da Previdência Social",
       "headline": "DATAPREV retifica edital do Concurso Público com mais de 204 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/dataprev-retifica-edital-do-concurso-publico-com-mais-de-204-vagas",
@@ -4875,7 +4958,7 @@
       "salary_val": 8747.61,
       "deadline_str": "18/08/2023",
       "deadline_iso": "2023-08-18",
-      "days_remaining": -1206,
+      "days_remaining": -1207,
       "vacancies": "222 vagas",
       "details": "222 vagas até R$ 8747,61 | Vários Cargos | Médio / Superior",
       "cargo_parts": [
@@ -4891,7 +4974,7 @@
       "maps_url": "https://www.google.com/maps/dir/Divinopolis+-+MG/Bras%C3%ADlia%2C+DF%2C+Brasil"
     },
     {
-      "id": 174,
+      "id": 177,
       "title": "Exército Brasileiro - 3ª Região Militar",
       "headline": "Exercito Brasileiro: 3ª Região Militar publica edital de Processo Seletivo",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-3-regiao-militar-publica-edital-de-processo-seletivo",
@@ -4903,7 +4986,7 @@
       "salary_val": 0.0,
       "deadline_str": "11/08/2023",
       "deadline_iso": "2023-08-11",
-      "days_remaining": -1213,
+      "days_remaining": -1214,
       "vacancies": "CR",
       "details": "Vagas | Médico, Dentista, Farmacêutico e Veterinário | Superior",
       "cargo_parts": [
@@ -4919,7 +5002,7 @@
       "maps_url": null
     },
     {
-      "id": 175,
+      "id": 178,
       "title": "Exército Brasileiro (EsFCEx)",
       "headline": "Exército divulga Concurso de Admissão para a ESFCEx",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-divulga-concurso-de-admissao-para-a-esfcex",
@@ -4931,7 +5014,7 @@
       "salary_val": 0.0,
       "deadline_str": "02/08/2023",
       "deadline_iso": "2023-08-02",
-      "days_remaining": -1222,
+      "days_remaining": -1223,
       "vacancies": "162 vagas",
       "details": "162 vagas | Curso de Formação de Oficiais do Serviço de Saúde | Superior",
       "cargo_parts": [
@@ -4947,7 +5030,7 @@
       "maps_url": null
     },
     {
-      "id": 176,
+      "id": 179,
       "title": "Exército Brasileiro - 12ª Região Militar",
       "headline": "Exército Brasileiro abre cinco Processos Seletivos para a 12ª região",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-abre-cinco-processos-seletivos-para-a-12-regiao",
@@ -4959,7 +5042,7 @@
       "salary_val": 0.0,
       "deadline_str": "31/07/2023",
       "deadline_iso": "2023-07-31",
-      "days_remaining": -1224,
+      "days_remaining": -1225,
       "vacancies": "CR",
       "details": "Vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -4975,7 +5058,7 @@
       "maps_url": null
     },
     {
-      "id": 177,
+      "id": 180,
       "title": "Exército Brasileiro - 11ª Região Militar",
       "headline": "Exército Brasileiro: 11º RM anuncia abertura de 9 novos Processos Seletivos",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-11-rm-anuncia-abertura-de-9-novos-processos-seletivos",
@@ -4987,7 +5070,7 @@
       "salary_val": 0.0,
       "deadline_str": "25/07/2023",
       "deadline_iso": "2023-07-25",
-      "days_remaining": -1230,
+      "days_remaining": -1231,
       "vacancies": "203 vagas",
       "details": "203 vagas | Vários Cargos | Fundamental / Médio / Superior",
       "cargo_parts": [
@@ -5003,7 +5086,7 @@
       "maps_url": null
     },
     {
-      "id": 178,
+      "id": 181,
       "title": "Aeronáutica do Brasil",
       "headline": "Comando da Aeronáutica anuncia novo Processo Seletivo de nível superior na área da Saúde",
       "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-anuncia-novo-processo-seletivo-de-nivel-superior-na-area-da-saude",
@@ -5015,7 +5098,7 @@
       "salary_val": 0.0,
       "deadline_str": "13/07/2023",
       "deadline_iso": "2023-07-13",
-      "days_remaining": -1242,
+      "days_remaining": -1243,
       "vacancies": "CR",
       "details": "Vagas | Serviço Militar Voluntário - Médico | Superior",
       "cargo_parts": [
@@ -5031,7 +5114,7 @@
       "maps_url": null
     },
     {
-      "id": 179,
+      "id": 182,
       "title": "Marinha do Brasil",
       "headline": "Marinha do Brasil retifica um dos novos Concursos Públicos com 44 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-retifica-um-dos-novos-concursos-publicos-com-44-vagas",
@@ -5043,7 +5126,7 @@
       "salary_val": 9070.6,
       "deadline_str": "25/06/2023",
       "deadline_iso": "2023-06-25",
-      "days_remaining": -1260,
+      "days_remaining": -1261,
       "vacancies": "44 vagas",
       "details": "44 vagas até R$ 9070,60 | Vários Cargos | Superior",
       "cargo_parts": [
@@ -5059,7 +5142,7 @@
       "maps_url": null
     },
     {
-      "id": 180,
+      "id": 183,
       "title": "Programa Mais Médicos",
       "headline": "Programa Mais Médicos divulga edital com mais de 5,9 mil vagas e bolsa de R$ 12 mil",
       "link": "https://www.pciconcursos.com.br/noticias/programa-mais-medicos-divulga-edital-com-mais-de-5-9-mil-vagas-e-bolsa-de-12-mil",
@@ -5071,7 +5154,7 @@
       "salary_val": 12386.5,
       "deadline_str": "31/05/2023",
       "deadline_iso": "2023-05-31",
-      "days_remaining": -1285,
+      "days_remaining": -1286,
       "vacancies": "5970 vagas",
       "details": "5970 vagas até R$ 12.386,50 | Médicos | Superior",
       "cargo_parts": [
@@ -5087,7 +5170,7 @@
       "maps_url": null
     },
     {
-      "id": 181,
+      "id": 184,
       "title": "Aeronáutica",
       "headline": "Aeronáutica divulga editais de seis novos exames de admissão com 208 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/aeronautica-divulga-editais-de-seis-novos-exames-de-admissao-com-208-vagas",
@@ -5099,7 +5182,7 @@
       "salary_val": 0.0,
       "deadline_str": "13/03/2023",
       "deadline_iso": "2023-03-13",
-      "days_remaining": -1364,
+      "days_remaining": -1365,
       "vacancies": "208 vagas",
       "details": "208 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -5115,7 +5198,7 @@
       "maps_url": null
     },
     {
-      "id": 182,
+      "id": 185,
       "title": "Marinha do Brasil - 4º Distrito Naval",
       "headline": "Dois Processos Seletivos são anunciados pela Marinha do Brasil",
       "link": "https://www.pciconcursos.com.br/noticias/dois-processos-seletivos-sao-anunciados-pela-marinha-do-brasil",
@@ -5127,7 +5210,7 @@
       "salary_val": 0.0,
       "deadline_str": "08/11/2022",
       "deadline_iso": "2022-11-08",
-      "days_remaining": -1489,
+      "days_remaining": -1490,
       "vacancies": "16 vagas",
       "details": "16 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -5143,7 +5226,7 @@
       "maps_url": null
     },
     {
-      "id": 183,
+      "id": 186,
       "title": "Marinha do Brasil - 7º Distrito Naval",
       "headline": "Marinha do Brasil divulga dois Processos Seletivos com 42 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-divulga-dois-processos-seletivos-com-42-vagas",
@@ -5155,7 +5238,7 @@
       "salary_val": 0.0,
       "deadline_str": "08/11/2022",
       "deadline_iso": "2022-11-08",
-      "days_remaining": -1489,
+      "days_remaining": -1490,
       "vacancies": "42 vagas",
       "details": "42 vagas | Vários Cargos | Superior",
       "cargo_parts": [
@@ -5171,7 +5254,7 @@
       "maps_url": null
     },
     {
-      "id": 184,
+      "id": 187,
       "title": "Exército Brasileiro (EsFCEx)",
       "headline": "EsFCEx do Exército abre novo Concurso de Admissão com 122 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/esfcex-do-exercito-abre-novo-concurso-de-admissao-com-122-vagas",
@@ -5183,7 +5266,7 @@
       "salary_val": 0.0,
       "deadline_str": "05/08/2022",
       "deadline_iso": "2022-08-05",
-      "days_remaining": -1584,
+      "days_remaining": -1585,
       "vacancies": "122 vagas",
       "details": "122 vagas | Curso de Formação de Oficiais | Superior",
       "cargo_parts": [
@@ -5199,7 +5282,7 @@
       "maps_url": null
     },
     {
-      "id": 185,
+      "id": 188,
       "title": "Exército Brasileiro - 9ª Região Militar",
       "headline": "Exército Brasileiro: 9ª Região Militar divulga novo Processo Seletivo",
       "link": "https://www.pciconcursos.com.br/noticias/exercito-brasileiro-9-regiao-militar-divulga-novo-processo-seletivo",
@@ -5211,7 +5294,7 @@
       "salary_val": 0.0,
       "deadline_str": "03/08/2022",
       "deadline_iso": "2022-08-03",
-      "days_remaining": -1586,
+      "days_remaining": -1587,
       "vacancies": "CR",
       "details": "Vagas | Médicos Voluntários | Superior",
       "cargo_parts": [
@@ -5227,7 +5310,7 @@
       "maps_url": null
     },
     {
-      "id": 186,
+      "id": 189,
       "title": "Marinha do Brasil (CSM)",
       "headline": "Concurso Público para médicos é anunciado pela Marinha do Brasil",
       "link": "https://www.pciconcursos.com.br/noticias/concurso-publico-para-medicos-e-anunciado-pela-marinha-do-brasil",
@@ -5239,7 +5322,7 @@
       "salary_val": 9070.6,
       "deadline_str": "24/07/2022",
       "deadline_iso": "2022-07-24",
-      "days_remaining": -1596,
+      "days_remaining": -1597,
       "vacancies": "25 vagas",
       "details": "25 vagas até R$ 9070,60 | Médicos | Superior",
       "cargo_parts": [
@@ -5255,7 +5338,7 @@
       "maps_url": null
     },
     {
-      "id": 187,
+      "id": 190,
       "title": "Aeronáutica",
       "headline": "Comando da Aeronáutica promove quatro Processos Seletivos para oficiais temporários",
       "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-promove-quatro-processos-seletivos-para-oficiais-temporarios",
@@ -5267,7 +5350,7 @@
       "salary_val": 0.0,
       "deadline_str": "08/07/2022",
       "deadline_iso": "2022-07-08",
-      "days_remaining": -1612,
+      "days_remaining": -1613,
       "vacancies": "CR",
       "details": "Vagas | Oficiais Temporários | Superior",
       "cargo_parts": [
@@ -5283,7 +5366,7 @@
       "maps_url": null
     },
     {
-      "id": 188,
+      "id": 191,
       "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares - HU UFSCAR",
       "headline": "EBSERH abre dois Processos Seletivos com 12 vagas",
       "link": "https://www.pciconcursos.com.br/noticias/ebserh-abre-dois-processos-seletivos-com-12-vagas",
@@ -5295,40 +5378,12 @@
       "salary_val": 8984.81,
       "deadline_str": "25/06/2022",
       "deadline_iso": "2022-06-25",
-      "days_remaining": -1625,
+      "days_remaining": -1626,
       "vacancies": "12 vagas",
       "details": "12 vagas até R$ 8984,81 | Médicos | Superior",
       "cargo_parts": [
         "12 vagas até R$ 8984,81",
         "Médicos",
-        "Superior"
-      ],
-      "dist_km": null,
-      "dist_road_km": null,
-      "distance_category": "Âmbito Nacional",
-      "lat": null,
-      "lng": null,
-      "maps_url": null
-    },
-    {
-      "id": 189,
-      "title": "EBSERH - Empresa Brasileira de Serviços Hospitalares",
-      "headline": "EBSERH realiza novo Processo Seletivo para médicos",
-      "link": "https://www.pciconcursos.com.br/noticias/ebserh-realiza-novo-processo-seletivo-para-medicos",
-      "city": "Âmbito Nacional",
-      "uf": "Nacional",
-      "status": "Encerrado",
-      "is_open": false,
-      "salary_str": "R$ 8984,81",
-      "salary_val": 8984.81,
-      "deadline_str": "21/06/2022",
-      "deadline_iso": "2022-06-21",
-      "days_remaining": -1629,
-      "vacancies": "4 vagas",
-      "details": "4 vagas até R$ 8984,81 | Médico | Superior",
-      "cargo_parts": [
-        "4 vagas até R$ 8984,81",
-        "Médico",
         "Superior"
       ],
       "dist_km": null,
